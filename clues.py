@@ -71,6 +71,22 @@ def _llm_rewrite(sentence, answer, detail):
     return clue
 
 
+def _scrub_answer_substrings(clue, answer):
+    """Guarantee the official checker's clue rule: the answer, as a substring
+    of the clue's letters-only text, must not appear. Blanking the exact word
+    is not enough (INDIA hides in "Indian", DUA in "individual"), so any
+    other word containing the answer as a substring is blanked too.
+    """
+    needle = answer.lower()
+    if needle not in re.sub(r"[^a-z]", "", clue.lower()):
+        return clue
+    out = []
+    for tok in clue.split(" "):
+        letters = re.sub(r"[^a-z]", "", tok.lower())
+        out.append("______" if needle in letters and tok != "______" else tok)
+    return " ".join(out)
+
+
 def make_clue(candidate, detail):
     sentence = candidate.headline_sentence if detail == "headline" else candidate.body_sentence
     if not sentence:
@@ -80,4 +96,4 @@ def make_clue(candidate, detail):
         cut = clue[:92].rsplit(",", 1)[0]
         clue = (cut if len(cut) > 35 else clue[:92]).rstrip()
     rewrite = _llm_rewrite(sentence, candidate.answer, detail) if os.environ.get("OPENAI_API_KEY") else None
-    return rewrite or clue
+    return _scrub_answer_substrings(rewrite or clue, candidate.answer)

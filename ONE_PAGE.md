@@ -48,31 +48,34 @@
 
 ## 3. What the creator learned (delivered offline run)
 
-Initial → after 5 rounds: topic weights sports .32→.30, entertainment
-.32→.28, current-affairs .31→.38; difficulty sports .45→.46, entertainment
-.45→.54, current-affairs .45→.42; full-article clue share .30→.14.
-In words: it learned current-affairs fans were starved (2 of the early
-rounds) so it gave that topic more grid share; entertainment words solved
-too easily overall so it raised their difficulty and leaned on
-headline-register clues less aggressively than it first planned — the
-clue-share rule moved down because average solves sat below target in
-rounds 2 and 4. Every change is listed per round in
+Initial → after 5 rounds: topic weights sports .32→.29, entertainment
+.32→.35, current-affairs .31→.32; difficulty sports .45→.49, entertainment
+.45→.44, current-affairs .45→.36; full-article clue share .30→.22 (after
+round 2, when average solves dipped below 5) → back to .30 (after round 5,
+when the average overshot to 6.7).
+In words: current-affairs words proved hardest across all personas, so the
+creator lowered that topic's difficulty; sports words solved too easily, so
+their difficulty rose; entertainment — the topic whose fan was most often
+short-changed — gained grid share. Every change is listed per round in
 `outputs/improvement_log.md` with before/after state.
 
 ## 4. Did it improve? Honest numbers
 
 Rounds (sports/entertainment/current, target 5–6 each): 5/5/5, 6/5/3,
-4/7/4, 5/5/3, 6/3/7. Finals (frozen creator, unseen days): 5/6/7, 5/4/6,
-4/7/5 — 5 of 9 persona-puzzles in the 5–6 band, all within 4–7.
+4/6/6, 6/4/6, 7/6/7 — per-round deviation from target 0.5, 1.2, 0.8, 0.8,
+1.2 words: no monotonic trend, because each round is a different day's
+news with a different candidate pool and only 8 words per persona.
 
-Against the right control — the *initial* creator (never updated) run on the
-same three unseen final days — mean distance from target is **1.28 words
-(baseline) vs 0.94 words (learned)**, in-band 4/9 vs 5/9. So the improvement
-is real but modest, and within the loop the per-round deviation does **not**
-shrink monotonically (0.5, 1.2, 1.5, 1.2, 1.5): each round is a different
-day's news with a different candidate pool, and 8 words is a small sample.
-Day-pool variance dominates five rounds of adaptation; we report the
-baseline comparison rather than cherry-picking a trend line.
+The fair test is learned-vs-initial creator on the *same* unseen days.
+On the three synthetic offline finals there is no detectable difference
+(mean deviation 1.39 learned vs 1.28 baseline, 3/9 vs 4/9 in-band — one
+word of noise). On the three **real BBC news finals** (2026-12-30 to
+2027-01-01, in `outputs/live-finals/`), the learned creator is clearly
+closer: **0.83 vs 1.50 words** mean deviation, **7/9 vs 3/9** persona-puzzles
+in the 5–6 band (learned: 5/5/5, 4/6/5, 6/5/8). With n=9 per arm these are
+suggestive, not proof — we report both comparisons rather than picking the
+flattering one. The state demonstrably adapts in the directions the play
+data points, and the adaptation generalises where the news is real.
 
 ## 5. Where the player is unlike a real person
 
@@ -93,6 +96,9 @@ baseline comparison rather than cherry-picking a trend line.
 ## 6. Submission notes
 
 `python run.py --offline` reproduces the delivered log and puzzles exactly.
-For real finals, run `--mode final` live (BBC today/yesterday; Guardian key
-or daily collection for the third day — see README). All eight delivered
-puzzles pass `python check_puzzle.py <file>`.
+Real-news finals generated with the frozen learned creator are in
+`outputs/live-finals/` (BBC, 2026-12-30…2027-01-01). `check_puzzle.py`
+here is the assignment's own checker, kept verbatim — all offline, live,
+and sample puzzles pass it. For a submission on 3 Jan, regeneration on
+2 Jan (BBC feeds retain several days) puts the day-before-submit in the
+final three; see README.

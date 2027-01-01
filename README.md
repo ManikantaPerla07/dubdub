@@ -49,9 +49,11 @@ day exists for that date, the run errors rather than silently faking news.
 
 To produce submission finals on submission eve: run the loop once
 (`python run.py --mode loop`, live or offline), then
-`python run.py --mode final` — BBC RSS covers today and yesterday well;
-for the third, older day either set `GUARDIAN_API_KEY` or generate that
-final on the day itself and keep the files. See `ONE_PAGE.md` §5.
+`python run.py --mode final` — BBC RSS feeds retain several days of items
+(verified 2026-12-30…2027-01-01 all available on 01-01); for older dates
+set `GUARDIAN_API_KEY`, or generate each final on its day and keep the
+files. Real-news finals from the delivered learned creator are in
+`outputs/live-finals/`. See `ONE_PAGE.md` §6.
 
 Optional: with `OPENAI_API_KEY` set, clue sentences may be rewritten into
 descriptive clues by an OpenAI-compatible model (template fallback on any
@@ -68,7 +70,8 @@ failure/leak). Off by default — see `ONE_PAGE.md`.
 | `creator.py` | Word selection by difficulty targets; persistent state; `learn()` from plays only |
 | `player.py` | Fixed persona knowledge model; stateless per puzzle; miss-limit give-ups |
 | `run.py` | One-command loop + frozen finals + log writing + validation |
-| `check_puzzle.py` | Standalone validator rebuilt from the brief's format spec |
+| `check_puzzle.py` | The assignment's own checker, verbatim (plus `sample_puzzle.json`) |
+| `outputs/live-finals/` | Real BBC-news finals from the frozen learned creator |
 
 Design rationale, rejected alternatives, measured improvement, and the
 player's limits are in **`ONE_PAGE.md`**.

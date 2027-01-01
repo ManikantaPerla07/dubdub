@@ -27,7 +27,7 @@
    "changes": [
     "sports words solved at 56% across personas: difficulty 0.45->0.40",
     "entertainment words solved at 78% across personas: difficulty 0.45->0.48",
-    "current_affairs words solved at 60% across personas: difficulty 0.45->0.42"
+    "current_affairs words solved at 50% across personas: difficulty 0.45->0.39"
    ],
    "state_before": {
     "topic_weights": {
@@ -55,7 +55,7 @@
     "difficulty": {
      "sports": 0.3997596153846154,
      "entertainment": 0.484375,
-     "current_affairs": 0.4232638888888889,
+     "current_affairs": 0.388125,
      "other": 0.45
     },
     "clue_full_share": 0.3,
@@ -87,9 +87,9 @@
    },
    "changes": [
     "current_affairs_fan solved 3/8 (target 5-6): current_affairs weight 0.31->0.44",
-    "sports words solved at 62% across personas: difficulty 0.40->0.38",
-    "entertainment words solved at 71% across personas: difficulty 0.48->0.49",
-    "current_affairs words solved at 80% across personas: difficulty 0.42->0.46",
+    "sports words solved at 56% across personas: difficulty 0.40->0.35",
+    "entertainment words solved at 56% across personas: difficulty 0.48->0.43",
+    "current_affairs words solved at 67% across personas: difficulty 0.39->0.38",
     "average solved 4.7/8: full-article clue share 0.30->0.22"
    ],
    "state_before": {
@@ -102,7 +102,7 @@
     "difficulty": {
      "sports": 0.3997596153846154,
      "entertainment": 0.484375,
-     "current_affairs": 0.4232638888888889,
+     "current_affairs": 0.388125,
      "other": 0.45
     },
     "clue_full_share": 0.3,
@@ -116,9 +116,9 @@
      "other": 0.0443
     },
     "difficulty": {
-     "sports": 0.37684294871794877,
-     "entertainment": 0.49375,
-     "current_affairs": 0.45763888888888893,
+     "sports": 0.3495192307692308,
+     "entertainment": 0.4341346153846154,
+     "current_affairs": 0.38125,
      "other": 0.45
     },
     "clue_full_share": 0.21999999999999997,
@@ -135,8 +135,8 @@
    "pool_size": 38,
    "solved_by_persona": {
     "sports_fan": 4,
-    "entertainment_fan": 7,
-    "current_affairs_fan": 4
+    "entertainment_fan": 6,
+    "current_affairs_fan": 6
    },
    "gave_up_by_persona": {
     "sports_fan": true,
@@ -144,16 +144,15 @@
     "current_affairs_fan": false
    },
    "words_by_topic": {
-    "sports": 3,
     "current_affairs": 3,
+    "sports": 3,
     "entertainment": 2
    },
    "changes": [
     "sports_fan solved 4/8 (target 5-6): sports weight 0.28->0.35",
-    "entertainment_fan solved 7/8 (target 5-6): entertainment weight 0.28->0.23",
-    "current_affairs_fan solved 4/8 (target 5-6): current_affairs weight 0.39->0.48",
-    "sports words solved at 88% across personas: difficulty 0.38->0.45",
-    "current_affairs words solved at 75% across personas: difficulty 0.46->0.48"
+    "sports words solved at 100% across personas: difficulty 0.35->0.47",
+    "entertainment words solved at 40% across personas: difficulty 0.43->0.35",
+    "current_affairs words solved at 56% across personas: difficulty 0.38->0.33"
    ],
    "state_before": {
     "topic_weights": {
@@ -163,9 +162,9 @@
      "other": 0.0443
     },
     "difficulty": {
-     "sports": 0.37684294871794877,
-     "entertainment": 0.49375,
-     "current_affairs": 0.45763888888888893,
+     "sports": 0.3495192307692308,
+     "entertainment": 0.4341346153846154,
+     "current_affairs": 0.38125,
      "other": 0.45
     },
     "clue_full_share": 0.21999999999999997,
@@ -173,21 +172,21 @@
    },
    "state_after": {
     "topic_weights": {
-     "sports": 0.3166,
-     "entertainment": 0.208,
-     "current_affairs": 0.4352,
-     "other": 0.0401
+     "sports": 0.3277,
+     "entertainment": 0.2656,
+     "current_affairs": 0.3651,
+     "other": 0.0416
     },
     "difficulty": {
-     "sports": 0.44559294871794874,
-     "entertainment": 0.49375,
-     "current_affairs": 0.4805555555555556,
+     "sports": 0.46850961538461544,
+     "entertainment": 0.34628739316239315,
+     "current_affairs": 0.3310096153846154,
      "other": 0.45
     },
     "clue_full_share": 0.21999999999999997,
     "rounds_completed": 3
    },
-   "seconds": 0.5
+   "seconds": 0.3
   },
   {
    "round": 4,
@@ -197,38 +196,37 @@
    "news_source": "bundled-demo-corpus (offline)",
    "pool_size": 54,
    "solved_by_persona": {
-    "sports_fan": 5,
-    "entertainment_fan": 5,
-    "current_affairs_fan": 3
+    "sports_fan": 6,
+    "entertainment_fan": 4,
+    "current_affairs_fan": 6
    },
    "gave_up_by_persona": {
-    "sports_fan": true,
-    "entertainment_fan": false,
+    "sports_fan": false,
+    "entertainment_fan": true,
     "current_affairs_fan": false
    },
    "words_by_topic": {
-    "sports": 3,
+    "entertainment": 2,
     "current_affairs": 3,
-    "entertainment": 2
+    "sports": 3
    },
    "changes": [
-    "current_affairs_fan solved 3/8 (target 5-6): current_affairs weight 0.44->0.50",
-    "sports words solved at 62% across personas: difficulty 0.45->0.42",
-    "entertainment words solved at 67% across personas: difficulty 0.49->0.49",
-    "current_affairs words solved at 57% across personas: difficulty 0.48->0.44",
-    "average solved 4.3/8: full-article clue share 0.22->0.14"
+    "entertainment_fan solved 4/8 (target 5-6): entertainment weight 0.27->0.33",
+    "sports words solved at 67% across personas: difficulty 0.47->0.46",
+    "entertainment words solved at 67% across personas: difficulty 0.35->0.34",
+    "current_affairs words solved at 67% across personas: difficulty 0.33->0.32"
    ],
    "state_before": {
     "topic_weights": {
-     "sports": 0.3166,
-     "entertainment": 0.208,
-     "current_affairs": 0.4352,
-     "other": 0.0401
+     "sports": 0.3277,
+     "entertainment": 0.2656,
+     "current_affairs": 0.3651,
+     "other": 0.0416
     },
     "difficulty": {
-     "sports": 0.44559294871794874,
-     "entertainment": 0.49375,
-     "current_affairs": 0.4805555555555556,
+     "sports": 0.46850961538461544,
+     "entertainment": 0.34628739316239315,
+     "current_affairs": 0.3310096153846154,
      "other": 0.45
     },
     "clue_full_share": 0.21999999999999997,
@@ -236,21 +234,21 @@
    },
    "state_after": {
     "topic_weights": {
-     "sports": 0.2974,
-     "entertainment": 0.1954,
-     "current_affairs": 0.4696,
-     "other": 0.0377
+     "sports": 0.3085,
+     "entertainment": 0.3085,
+     "current_affairs": 0.3438,
+     "other": 0.0392
     },
     "difficulty": {
-     "sports": 0.42267628205128205,
-     "entertainment": 0.486875,
-     "current_affairs": 0.4399305555555556,
+     "sports": 0.4605769230769231,
+     "entertainment": 0.33941239316239313,
+     "current_affairs": 0.32307692307692304,
      "other": 0.45
     },
-    "clue_full_share": 0.13999999999999996,
+    "clue_full_share": 0.21999999999999997,
     "rounds_completed": 4
    },
-   "seconds": 0.2
+   "seconds": 0.6
   },
   {
    "round": 5,
@@ -260,60 +258,61 @@
    "news_source": "bundled-demo-corpus (offline)",
    "pool_size": 44,
    "solved_by_persona": {
-    "sports_fan": 6,
-    "entertainment_fan": 3,
+    "sports_fan": 7,
+    "entertainment_fan": 6,
     "current_affairs_fan": 7
    },
    "gave_up_by_persona": {
     "sports_fan": false,
-    "entertainment_fan": true,
+    "entertainment_fan": false,
     "current_affairs_fan": false
    },
    "words_by_topic": {
-    "sports": 2,
-    "current_affairs": 4,
-    "entertainment": 2
+    "entertainment": 2,
+    "sports": 3,
+    "current_affairs": 3
    },
    "changes": [
-    "entertainment_fan solved 3/8 (target 5-6): entertainment weight 0.20->0.28",
-    "current_affairs_fan solved 7/8 (target 5-6): current_affairs weight 0.47->0.38",
-    "sports words solved at 80% across personas: difficulty 0.42->0.46",
-    "entertainment words solved at 83% across personas: difficulty 0.49->0.54",
-    "current_affairs words solved at 64% across personas: difficulty 0.44->0.42"
+    "sports_fan solved 7/8 (target 5-6): sports weight 0.31->0.25",
+    "current_affairs_fan solved 7/8 (target 5-6): current_affairs weight 0.34->0.28",
+    "sports words solved at 78% across personas: difficulty 0.46->0.49",
+    "entertainment words solved at 100% across personas: difficulty 0.34->0.44",
+    "current_affairs words solved at 78% across personas: difficulty 0.32->0.36",
+    "average solved 6.7/8: full-article clue share 0.22->0.30"
    ],
    "state_before": {
     "topic_weights": {
-     "sports": 0.2974,
-     "entertainment": 0.1954,
-     "current_affairs": 0.4696,
-     "other": 0.0377
+     "sports": 0.3085,
+     "entertainment": 0.3085,
+     "current_affairs": 0.3438,
+     "other": 0.0392
     },
     "difficulty": {
-     "sports": 0.42267628205128205,
-     "entertainment": 0.486875,
-     "current_affairs": 0.4399305555555556,
+     "sports": 0.4605769230769231,
+     "entertainment": 0.33941239316239313,
+     "current_affairs": 0.32307692307692304,
      "other": 0.45
     },
-    "clue_full_share": 0.13999999999999996,
+    "clue_full_share": 0.21999999999999997,
     "rounds_completed": 4
    },
    "state_after": {
     "topic_weights": {
-     "sports": 0.2995,
-     "entertainment": 0.2792,
-     "current_affairs": 0.3833,
-     "other": 0.038
+     "sports": 0.2853,
+     "entertainment": 0.352,
+     "current_affairs": 0.318,
+     "other": 0.0447
     },
     "difficulty": {
-     "sports": 0.4570512820512821,
-     "entertainment": 0.535,
-     "current_affairs": 0.4193055555555556,
+     "sports": 0.4949519230769231,
+     "entertainment": 0.44253739316239316,
+     "current_affairs": 0.35745192307692303,
      "other": 0.45
     },
-    "clue_full_share": 0.13999999999999996,
+    "clue_full_share": 0.3,
     "rounds_completed": 5
    },
-   "seconds": 0.4
+   "seconds": 0.6
   }
  ],
  "finals": [
@@ -325,7 +324,7 @@
    "news_source": "bundled-demo-corpus (offline)",
    "pool_size": 47,
    "solved_by_persona": {
-    "sports_fan": 5,
+    "sports_fan": 4,
     "entertainment_fan": 6,
     "current_affairs_fan": 7
    },
@@ -335,9 +334,9 @@
     "current_affairs_fan": false
    },
    "words_by_topic": {
-    "sports": 3,
-    "current_affairs": 3,
-    "entertainment": 2
+    "sports": 2,
+    "entertainment": 3,
+    "current_affairs": 3
    }
   },
   {
@@ -348,19 +347,19 @@
    "news_source": "bundled-demo-corpus (offline)",
    "pool_size": 43,
    "solved_by_persona": {
-    "sports_fan": 5,
-    "entertainment_fan": 4,
+    "sports_fan": 3,
+    "entertainment_fan": 6,
     "current_affairs_fan": 6
    },
    "gave_up_by_persona": {
     "sports_fan": true,
-    "entertainment_fan": true,
+    "entertainment_fan": false,
     "current_affairs_fan": false
    },
    "words_by_topic": {
+    "entertainment": 3,
     "current_affairs": 3,
-    "entertainment": 2,
-    "sports": 3
+    "sports": 2
    }
   },
   {
@@ -371,18 +370,18 @@
    "news_source": "bundled-demo-corpus (offline)",
    "pool_size": 49,
    "solved_by_persona": {
-    "sports_fan": 4,
+    "sports_fan": 8,
     "entertainment_fan": 7,
-    "current_affairs_fan": 5
+    "current_affairs_fan": 7
    },
    "gave_up_by_persona": {
-    "sports_fan": true,
+    "sports_fan": false,
     "entertainment_fan": false,
     "current_affairs_fan": false
    },
    "words_by_topic": {
-    "sports": 3,
-    "entertainment": 2,
+    "sports": 2,
+    "entertainment": 3,
     "current_affairs": 3
    }
   }

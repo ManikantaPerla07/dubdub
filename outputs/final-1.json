@@ -2,36 +2,64 @@
  "puzzle_id": "final-1",
  "news_date": "2026-12-29",
  "grid": [
-  "#########",
-  "##CELTIC#",
-  "######N##",
-  "######D##",
-  "#O#D##IPL",
-  "#SHARMA#E",
-  "#C#V####E",
-  "LAGOS###D",
-  "#R#S####S"
+  "K####ASIA",
+  "I#####W##",
+  "P#I###I##",
+  "RANGERS##",
+  "O#D#U#S##",
+  "P#I#R####",
+  "#LAGOS###",
+  "####P####",
+  "##LEEDS##"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
-   "row": 2,
-   "col": 3,
-   "answer": "CELTIC",
-   "clue": "______ beat Rangers in Glasgow derby to stay top of league",
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "KIPROP",
+   "clue": "Marathon runner ______ shatters course record in Boston",
    "topic": "sports",
    "source": {
-    "title": "Celtic beat Rangers in Glasgow derby to stay top of league",
-    "url": "https://example.com/news/2026-12-29/celtic-rangers-derby",
+    "title": "Marathon runner Kiprop shatters course record in Boston",
+    "url": "https://example.com/news/2026-12-29/kiprop-boston-marathon",
     "published_date": "2026-12-29"
    }
   },
   {
-   "id": "2D",
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "ASIA",
+   "clue": "Coldplay announced a stadium tour across Europe and ______.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Rock band Coldplay announce stadium tour across Europe and Asia",
+    "url": "https://example.com/news/2026-12-29/coldplay-stadium-tour",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
    "direction": "down",
-   "row": 2,
+   "row": 1,
    "col": 7,
+   "answer": "SWISS",
+   "clue": "The ______ resort hosted bankers from Zurich and officials from Argentina.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Finance ministers meet in Davos to tackle sovereign debt",
+    "url": "https://example.com/news/2026-12-29/davos-debt-meeting",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
    "answer": "INDIA",
    "clue": "Solar farm in Rajasthan to power a million homes in ______",
    "topic": "current_affairs",
@@ -42,86 +70,58 @@
    }
   },
   {
-   "id": "3D",
-   "direction": "down",
-   "row": 5,
-   "col": 2,
-   "answer": "OSCAR",
-   "clue": "______ buzz grows for film shot entirely in Morocco desert",
-   "topic": "entertainment",
-   "source": {
-    "title": "Oscar buzz grows for film shot entirely in Morocco desert",
-    "url": "https://example.com/news/2026-12-29/morocco-oscar-film",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 5,
-   "col": 4,
-   "answer": "DAVOS",
-   "clue": "Finance ministers met in ______ to discuss sovereign debt.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Finance ministers meet in Davos to tackle sovereign debt",
-    "url": "https://example.com/news/2026-12-29/davos-debt-meeting",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
    "id": "5A",
    "direction": "across",
-   "row": 5,
-   "col": 7,
-   "answer": "IPL",
-   "clue": "Sharma ton powers Mumbai Indians to ______ final in Chennai",
+   "row": 4,
+   "col": 1,
+   "answer": "RANGERS",
+   "clue": "Celtic beat ______ in Glasgow derby to stay top of league",
    "topic": "sports",
    "source": {
-    "title": "Sharma ton powers Mumbai Indians to IPL final in Chennai",
-    "url": "https://example.com/news/2026-12-29/sharma-ipl-final",
+    "title": "Celtic beat Rangers in Glasgow derby to stay top of league",
+    "url": "https://example.com/news/2026-12-29/celtic-rangers-derby",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "6D",
    "direction": "down",
-   "row": 5,
-   "col": 9,
-   "answer": "LEEDS",
-   "clue": "The firm in England said hospitals in ______ will test the technology.",
-   "topic": "current_affairs",
+   "row": 4,
+   "col": 5,
+   "answer": "EUROPE",
+   "clue": "Rock band Coldplay announce stadium tour across ______ and Asia",
+   "topic": "entertainment",
    "source": {
-    "title": "Chip designer in Cambridge unveils tiny processor for medical devices",
-    "url": "https://example.com/news/2026-12-29/cambridge-chip-device",
+    "title": "Rock band Coldplay announce stadium tour across Europe and Asia",
+    "url": "https://example.com/news/2026-12-29/coldplay-stadium-tour",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 6,
+   "row": 7,
    "col": 2,
-   "answer": "SHARMA",
-   "clue": "______ ton powers Mumbai Indians to IPL final in Chennai",
-   "topic": "sports",
-   "source": {
-    "title": "Sharma ton powers Mumbai Indians to IPL final in Chennai",
-    "url": "https://example.com/news/2026-12-29/sharma-ipl-final",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "8A",
-   "direction": "across",
-   "row": 8,
-   "col": 1,
    "answer": "LAGOS",
    "clue": "A novel by a Nigerian author won a global fiction prize in ______.",
    "topic": "entertainment",
    "source": {
     "title": "Novel by Nigerian author wins global fiction prize in Lagos",
     "url": "https://example.com/news/2026-12-29/okafor-lagos-novel",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "LEEDS",
+   "clue": "The firm in England said hospitals in ______ will test the technology.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Chip designer in Cambridge unveils tiny processor for medical devices",
+    "url": "https://example.com/news/2026-12-29/cambridge-chip-device",
     "published_date": "2026-12-29"
    }
   }
@@ -131,75 +131,71 @@
    "persona": "sports_fan",
    "attempts": [
     {
+     "word": "1D",
+     "guess": "KIPROP"
+    },
+    {
      "word": "5A",
-     "guess": "IPL"
-    },
-    {
-     "word": "2D",
-     "guess": "INDIA"
-    },
-    {
-     "word": "7A",
-     "guess": "SHARMA"
-    },
-    {
-     "word": "1A",
-     "guess": "CELTIC"
-    },
-    {
-     "word": "3D",
-     "guess": "OSCAR"
+     "guess": "RANGERS"
     },
     {
      "word": "4D",
-     "guess": "LEEDS"
-    },
-    {
-     "word": "8A",
-     "guess": "SEOUL"
+     "guess": "INDIA"
     },
     {
      "word": "6D",
-     "guess": "INDIA"
+     "guess": "EUROPE"
+    },
+    {
+     "word": "7A",
+     "guess": "PARIS"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "DAVOS"
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 4
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "8A",
-     "guess": "LAGOS"
-    },
-    {
-     "word": "3D",
-     "guess": "OSCAR"
-    },
-    {
-     "word": "5A",
-     "guess": "IPL"
-    },
-    {
-     "word": "2D",
-     "guess": "INDIA"
+     "word": "2A",
+     "guess": "ASIA"
     },
     {
      "word": "7A",
-     "guess": "SHARMA"
-    },
-    {
-     "word": "1A",
-     "guess": "CELTIC"
-    },
-    {
-     "word": "4D",
-     "guess": "SWISS"
+     "guess": "LAGOS"
     },
     {
      "word": "6D",
-     "guess": "DAVOS"
+     "guess": "EUROPE"
+    },
+    {
+     "word": "4D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "5A",
+     "guess": "RANGERS"
+    },
+    {
+     "word": "1D",
+     "guess": "KIPROP"
+    },
+    {
+     "word": "3D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "8A",
+     "guess": "SWISS"
     }
    ],
    "gave_up": false,
@@ -210,35 +206,35 @@
    "attempts": [
     {
      "word": "4D",
-     "guess": "DAVOS"
-    },
-    {
-     "word": "2D",
      "guess": "INDIA"
     },
     {
      "word": "5A",
-     "guess": "IPL"
-    },
-    {
-     "word": "7A",
-     "guess": "SHARMA"
-    },
-    {
-     "word": "6D",
-     "guess": "LEEDS"
+     "guess": "RANGERS"
     },
     {
      "word": "3D",
-     "guess": "OSCAR"
+     "guess": "SWISS"
     },
     {
-     "word": "1A",
-     "guess": "CELTIC"
+     "word": "1D",
+     "guess": "KIPROP"
+    },
+    {
+     "word": "6D",
+     "guess": "EUROPE"
     },
     {
      "word": "8A",
-     "guess": ""
+     "guess": "LEEDS"
+    },
+    {
+     "word": "2A",
+     "guess": "ASIA"
+    },
+    {
+     "word": "7A",
+     "guess": "TOKYO"
     }
    ],
    "gave_up": false,

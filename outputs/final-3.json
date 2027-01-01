@@ -2,66 +2,38 @@
  "puzzle_id": "final-3",
  "news_date": "2026-12-31",
  "grid": [
-  "##SPAIN##",
-  "#R##K####",
-  "FESTIVAL#",
-  "#T#E#####",
-  "HASSAN###",
-  "#I#C#O###",
-  "#L#O#ROME",
-  "#####T###",
-  "#####H###"
+  "#########",
+  "##CRICKET",
+  "##A######",
+  "##NORTH##",
+  "##N#E#A#Y",
+  "##E#TESCO",
+  "##S#A#S#R",
+  "####I#A#K",
+  "#GOTLAND#"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
-   "row": 1,
+   "row": 2,
    "col": 3,
-   "answer": "SPAIN",
-   "clue": "The Dutch athlete won gold ahead of runners from Italy and ______.",
+   "answer": "CRICKET",
+   "clue": "Australia won the Boxing Day test at the Melbourne ______ Ground.",
    "topic": "sports",
    "source": {
-    "title": "Athlete Hassan completes double at European championships in Rome",
-    "url": "https://example.com/news/2026-12-31/hassan-rome-double",
+    "title": "Australia win Boxing Day test at Melbourne Cricket Ground",
+    "url": "https://example.com/news/2026-12-31/australia-boxing-day-test",
     "published_date": "2026-12-31"
    }
   },
   {
-   "id": "2D",
-   "direction": "down",
-   "row": 1,
-   "col": 5,
-   "answer": "AKI",
-   "clue": "Director ______ Lindholm shot the comedy in Helsinki and Tampere during winter.",
-   "topic": "entertainment",
-   "source": {
-    "title": "Festival film from Finland charms critics in Cannes again",
-    "url": "https://example.com/news/2026-12-31/finland-cannes-film",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
-   "id": "3D",
+   "id": "1D",
    "direction": "down",
    "row": 2,
-   "col": 2,
-   "answer": "RETAIL",
-   "clue": "______ giant Tesco creates thousands of jobs in Leeds warehouses",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Retail giant Tesco creates thousands of jobs in Leeds warehouses",
-    "url": "https://example.com/news/2026-12-31/tesco-leeds-jobs",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
-   "id": "4A",
-   "direction": "across",
-   "row": 3,
-   "col": 1,
-   "answer": "FESTIVAL",
-   "clue": "______ film from Finland charms critics in Cannes again",
+   "col": 3,
+   "answer": "CANNES",
+   "clue": "Festival film from Finland charms critics in ______ again",
    "topic": "entertainment",
    "source": {
     "title": "Festival film from Finland charms critics in Cannes again",
@@ -70,38 +42,10 @@
    }
   },
   {
-   "id": "5D",
-   "direction": "down",
-   "row": 3,
-   "col": 4,
-   "answer": "TESCO",
-   "clue": "Retail giant ______ creates thousands of jobs in Leeds warehouses",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Retail giant Tesco creates thousands of jobs in Leeds warehouses",
-    "url": "https://example.com/news/2026-12-31/tesco-leeds-jobs",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
-   "id": "6A",
+   "id": "2A",
    "direction": "across",
-   "row": 5,
-   "col": 1,
-   "answer": "HASSAN",
-   "clue": "Athlete ______ completes double at European championships in Rome",
-   "topic": "sports",
-   "source": {
-    "title": "Athlete Hassan completes double at European championships in Rome",
-    "url": "https://example.com/news/2026-12-31/hassan-rome-double",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
-   "id": "7D",
-   "direction": "down",
-   "row": 5,
-   "col": 6,
+   "row": 4,
+   "col": 3,
    "answer": "NORTH",
    "clue": "Research vessel reaches ______ Pole in expedition from Tromso",
    "topic": "current_affairs",
@@ -112,16 +56,72 @@
    }
   },
   {
-   "id": "8A",
-   "direction": "across",
-   "row": 7,
-   "col": 6,
-   "answer": "ROME",
-   "clue": "Athlete Hassan completes double at European championships in ______",
+   "id": "3D",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "RETAIL",
+   "clue": "______ giant Tesco creates thousands of jobs in Leeds warehouses",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Retail giant Tesco creates thousands of jobs in Leeds warehouses",
+    "url": "https://example.com/news/2026-12-31/tesco-leeds-jobs",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "HASSAN",
+   "clue": "Athlete ______ completes double at European championships in Rome",
    "topic": "sports",
    "source": {
     "title": "Athlete Hassan completes double at European championships in Rome",
     "url": "https://example.com/news/2026-12-31/hassan-rome-double",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "YORK",
+   "clue": "Streamer announces live concert from rooftop in New ______",
+   "topic": "entertainment",
+   "source": {
+    "title": "Streamer announces live concert from rooftop in New York",
+    "url": "https://example.com/news/2026-12-31/rooftop-new-york-concert",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "TESCO",
+   "clue": "Retail giant ______ creates thousands of jobs in Leeds warehouses",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Retail giant Tesco creates thousands of jobs in Leeds warehouses",
+    "url": "https://example.com/news/2026-12-31/tesco-leeds-jobs",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "GOTLAND",
+   "clue": "Pop duo from Sweden release album recorded on island of ______",
+   "topic": "entertainment",
+   "source": {
+    "title": "Pop duo from Sweden release album recorded on island of Gotland",
+    "url": "https://example.com/news/2026-12-31/swedish-duo-gotland",
     "published_date": "2026-12-31"
    }
   }
@@ -131,75 +131,75 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "8A",
-     "guess": "ROME"
+     "word": "1A",
+     "guess": "CRICKET"
     },
     {
-     "word": "7D",
+     "word": "4D",
+     "guess": "HASSAN"
+    },
+    {
+     "word": "2A",
      "guess": "NORTH"
     },
     {
-     "word": "6A",
-     "guess": "HASSAN"
+     "word": "1D",
+     "guess": "CANNES"
     },
     {
-     "word": "5D",
-     "guess": "TESCO"
-    },
-    {
-     "word": "1A",
-     "guess": ""
-    },
-    {
-     "word": "3D",
-     "guess": "OTTAWA"
-    },
-    {
-     "word": "4A",
-     "guess": ""
-    },
-    {
-     "word": "2D",
-     "guess": ""
-    }
-   ],
-   "gave_up": true,
-   "words_solved": 4
-  },
-  {
-   "persona": "entertainment_fan",
-   "attempts": [
-    {
-     "word": "2D",
-     "guess": "AKI"
-    },
-    {
-     "word": "4A",
-     "guess": "FESTIVAL"
-    },
-    {
-     "word": "5D",
-     "guess": "TESCO"
-    },
-    {
-     "word": "6A",
-     "guess": "HASSAN"
+     "word": "7A",
+     "guess": "GOTLAND"
     },
     {
      "word": "3D",
      "guess": "RETAIL"
     },
     {
-     "word": "7D",
+     "word": "6A",
+     "guess": "TESCO"
+    },
+    {
+     "word": "5D",
+     "guess": "YORK"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "YORK"
+    },
+    {
+     "word": "1D",
+     "guess": "CANNES"
+    },
+    {
+     "word": "2A",
      "guess": "NORTH"
     },
     {
-     "word": "8A",
-     "guess": "ROME"
+     "word": "4D",
+     "guess": "HASSAN"
+    },
+    {
+     "word": "7A",
+     "guess": "GOTLAND"
+    },
+    {
+     "word": "6A",
+     "guess": "TESCO"
+    },
+    {
+     "word": "3D",
+     "guess": "RETAIL"
     },
     {
      "word": "1A",
-     "guess": "ITALY"
+     "guess": "CUMMINS"
     }
    ],
    "gave_up": false,
@@ -209,40 +209,40 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "7D",
+     "word": "2A",
      "guess": "NORTH"
-    },
-    {
-     "word": "8A",
-     "guess": "ROME"
-    },
-    {
-     "word": "5D",
-     "guess": "TESCO"
-    },
-    {
-     "word": "6A",
-     "guess": "HASSAN"
     },
     {
      "word": "3D",
      "guess": "RETAIL"
     },
     {
-     "word": "4A",
-     "guess": "BROOKLYN"
+     "word": "6A",
+     "guess": "TESCO"
     },
     {
-     "word": "2D",
-     "guess": "FINLAND"
+     "word": "4D",
+     "guess": "HASSAN"
+    },
+    {
+     "word": "7A",
+     "guess": "GOTLAND"
+    },
+    {
+     "word": "5D",
+     "guess": "YORK"
+    },
+    {
+     "word": "1D",
+     "guess": "CANNES"
     },
     {
      "word": "1A",
-     "guess": "DUTCH"
+     "guess": "CUMMINS"
     }
    ],
    "gave_up": false,
-   "words_solved": 5
+   "words_solved": 7
   }
  ]
 }

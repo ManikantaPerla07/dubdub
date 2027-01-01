@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "final-1",
+ "news_date": "2026-12-30",
+ "grid": [
+  "####I####",
+  "##DENCH##",
+  "#B##D####",
+  "#A##I###N",
+  "#NOWAKS#O",
+  "#K####M#W",
+  "#S##CHINA",
+  "#Y####T#K",
+  "###HIGHS#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "INDIA",
+   "clue": "Two of ______ most respected conglomerates, the Tata and TVS groups",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India's biggest corporate feuds that went public in 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "DENCH",
+   "clue": "Judi ______ pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+   "topic": "entertainment",
+   "source": {
+    "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+    "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "answer": "BANKSY",
+   "clue": "Where are ______ Spraycation artworks five years on?",
+   "topic": "entertainment",
+   "source": {
+    "title": "Where are Banksy's Spraycation artworks five years on?",
+    "url": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do?at_medium=RSS&at_campaign=rss",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "NOWAK",
+   "clue": "Mother of Henry ______ killer launches legal challenge ahead of deportation",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+    "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "answer": "NOWAKS",
+   "clue": "Mother of Henry ______ killer launches legal challenge ahead of deportation",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+    "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "answer": "SMITH",
+   "clue": "Former Australia captain Steve ______ says \"we'll see if I come back\" to the Melbourne Crick",
+   "topic": "sports",
+   "source": {
+    "title": "'We'll see if I come back' - Smith casts doubt on MCG return",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "answer": "CHINA",
+   "clue": "New Dune film to be released in ______ despite cancellation of premiere",
+   "topic": "entertainment",
+   "source": {
+    "title": "New Dune film to be released in China despite cancellation of premiere",
+    "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "HIGHS",
+   "clue": "______, lows & controversy - Scottish sport 2026 in pictures",
+   "topic": "sports",
+   "source": {
+    "title": "Highs, lows & controversy - Scottish sport 2026 in pictures",
+    "url": "https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo?at_medium=RSS&at_campaign=rss",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "SMITH"
+    },
+    {
+     "word": "8A",
+     "guess": "HIGHS"
+    },
+    {
+     "word": "7A",
+     "guess": "CHINA"
+    },
+    {
+     "word": "4D",
+     "guess": "NOWAK"
+    },
+    {
+     "word": "5A",
+     "guess": "NOWAKS"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "NOWAK"
+    },
+    {
+     "word": "3D",
+     "guess": "CASINO"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "DENCH"
+    },
+    {
+     "word": "3D",
+     "guess": "BANKSY"
+    },
+    {
+     "word": "7A",
+     "guess": "CHINA"
+    },
+    {
+     "word": "4D",
+     "guess": "NOWAK"
+    },
+    {
+     "word": "5A",
+     "guess": "NOWAKS"
+    },
+    {
+     "word": "6D",
+     "guess": "FRANK"
+    },
+    {
+     "word": "8A",
+     "guess": "STEVE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "5A",
+     "guess": "NOWAKS"
+    },
+    {
+     "word": "4D",
+     "guess": "NOWAK"
+    },
+    {
+     "word": "2A",
+     "guess": "DENCH"
+    },
+    {
+     "word": "7A",
+     "guess": "CHINA"
+    },
+    {
+     "word": "6D",
+     "guess": "NYONI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

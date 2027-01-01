@@ -184,18 +184,11 @@ def fetch_for_date(want_date, offline=False):
         raise FileNotFoundError(
             f"No bundled news for {want_date}. Available: {bundled_dates()}")
 
-    # BBC RSS only carries the last day or so but has body summaries, so try
-    # it first for recent dates; the dated archives (Guardian if keyed, else
-    # GDELT headlines) serve older dates.
-    try:
-        age_days = (date.today() - date.fromisoformat(want_date)).days
-    except Exception:
-        age_days = 99
+    # BBC RSS first: it is fast, carries body summaries, and in practice its
+    # feeds retain items for a few days back. The dated archives (Guardian if
+    # keyed, else GDELT headlines) serve dates the feeds no longer carry.
     sources = [("BBC RSS", _fetch_bbc), ("The Guardian API", _fetch_guardian),
-               ("GDELT", _fetch_gdelt)] \
-        if age_days <= 1 else \
-        [("The Guardian API", _fetch_guardian), ("GDELT", _fetch_gdelt),
-         ("BBC RSS", _fetch_bbc)]
+               ("GDELT", _fetch_gdelt)]
     for label, fn in sources:
         try:
             arts = fn(want_date)

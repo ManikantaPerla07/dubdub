@@ -2,28 +2,28 @@
  "puzzle_id": "round-3",
  "news_date": "2026-12-26",
  "grid": [
-  "###BRAZIL",
-  "A#G#E####",
-  "ICELAND##",
-  "R#N#L####",
-  "B#E######",
-  "U#V##C###",
-  "S#ASHES##",
-  "#####R###",
-  "SUNDANCE#"
+  "#CANBERRA",
+  "#####U###",
+  "#G###REAL",
+  "WEST#O##O",
+  "#N###P##N",
+  "LEAGUE##D",
+  "#V######O",
+  "#ASHES##N",
+  "#########"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 4,
-   "answer": "BRAZIL",
-   "clue": "Real Madrid sign teenage striker from ______ for record fee",
-   "topic": "sports",
+   "col": 2,
+   "answer": "CANBERRA",
+   "clue": "Budget surplus narrows as defence spending rises in ______",
+   "topic": "current_affairs",
    "source": {
-    "title": "Real Madrid sign teenage striker from Brazil for record fee",
-    "url": "https://example.com/news/2026-12-26/madrid-brazil-striker",
+    "title": "Budget surplus narrows as defence spending rises in Canberra",
+    "url": "https://example.com/news/2026-12-26/canberra-budget-surplus",
     "published_date": "2026-12-26"
    }
   },
@@ -31,35 +31,21 @@
    "id": "2D",
    "direction": "down",
    "row": 1,
-   "col": 5,
-   "answer": "REAL",
-   "clue": "______ Madrid sign teenage striker from Brazil for record fee",
-   "topic": "sports",
+   "col": 6,
+   "answer": "EUROPE",
+   "clue": "The team at CERN held the hot plasma longer than any rival laboratory in ______.",
+   "topic": "current_affairs",
    "source": {
-    "title": "Real Madrid sign teenage striker from Brazil for record fee",
-    "url": "https://example.com/news/2026-12-26/madrid-brazil-striker",
+    "title": "Scientists in Geneva report breakthrough in fusion experiment",
+    "url": "https://example.com/news/2026-12-26/geneva-fusion-breakthrough",
     "published_date": "2026-12-26"
    }
   },
   {
    "id": "3D",
    "direction": "down",
-   "row": 2,
-   "col": 1,
-   "answer": "AIRBUS",
-   "clue": "Airline Meridian orders fifty planes in deal with ______ in Toulouse",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Airline Meridian orders fifty planes in deal with Airbus in Toulouse",
-    "url": "https://example.com/news/2026-12-26/meridian-airbus-order",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 2,
-   "col": 3,
+   "row": 3,
+   "col": 2,
    "answer": "GENEVA",
    "clue": "Scientists in ______ report breakthrough in fusion experiment",
    "topic": "current_affairs",
@@ -70,58 +56,72 @@
    }
   },
   {
-   "id": "5A",
+   "id": "4A",
    "direction": "across",
    "row": 3,
-   "col": 1,
-   "answer": "ICELAND",
-   "clue": "An indie film shot in ______ won the top prize at Sundance.",
-   "topic": "entertainment",
+   "col": 6,
+   "answer": "REAL",
+   "clue": "______ Madrid sign teenage striker from Brazil for record fee",
+   "topic": "sports",
    "source": {
-    "title": "Indie film shot in Iceland wins top prize at Sundance",
-    "url": "https://example.com/news/2026-12-26/iceland-sundance-film",
+    "title": "Real Madrid sign teenage striker from Brazil for record fee",
+    "url": "https://example.com/news/2026-12-26/madrid-brazil-striker",
     "published_date": "2026-12-26"
    }
   },
   {
-   "id": "6D",
+   "id": "5D",
    "direction": "down",
-   "row": 6,
-   "col": 6,
-   "answer": "CERN",
-   "clue": "The team at ______ held the hot plasma longer than any rival laboratory in Europe.",
-   "topic": "current_affairs",
+   "row": 3,
+   "col": 9,
+   "answer": "LONDON",
+   "clue": "Producers in ______ said demand for tickets remains exceptionally strong.",
+   "topic": "entertainment",
    "source": {
-    "title": "Scientists in Geneva report breakthrough in fusion experiment",
-    "url": "https://example.com/news/2026-12-26/geneva-fusion-breakthrough",
+    "title": "West End musical Hamilton extends run to next spring",
+    "url": "https://example.com/news/2026-12-26/hamilton-west-end",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "WEST",
+   "clue": "The ______ End production of Hamilton extended its run until next spring.",
+   "topic": "entertainment",
+   "source": {
+    "title": "West End musical Hamilton extends run to next spring",
+    "url": "https://example.com/news/2026-12-26/hamilton-west-end",
     "published_date": "2026-12-26"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 7,
-   "col": 3,
-   "answer": "ASHES",
-   "clue": "Cricket Australia name young captain for ______ series in Sydney",
+   "row": 6,
+   "col": 1,
+   "answer": "LEAGUE",
+   "clue": "Olympic sprinter breaks national record at Diamond ______ in Zurich",
    "topic": "sports",
    "source": {
-    "title": "Cricket Australia name young captain for Ashes series in Sydney",
-    "url": "https://example.com/news/2026-12-26/australia-ashes-captain",
+    "title": "Olympic sprinter breaks national record at Diamond League in Zurich",
+    "url": "https://example.com/news/2026-12-26/sprinter-zurich-record",
     "published_date": "2026-12-26"
    }
   },
   {
    "id": "8A",
    "direction": "across",
-   "row": 9,
-   "col": 1,
-   "answer": "SUNDANCE",
-   "clue": "An indie film shot in Iceland won the top prize at ______.",
-   "topic": "entertainment",
+   "row": 8,
+   "col": 2,
+   "answer": "ASHES",
+   "clue": "Cricket Australia name young captain for ______ series in Sydney",
+   "topic": "sports",
    "source": {
-    "title": "Indie film shot in Iceland wins top prize at Sundance",
-    "url": "https://example.com/news/2026-12-26/iceland-sundance-film",
+    "title": "Cricket Australia name young captain for Ashes series in Sydney",
+    "url": "https://example.com/news/2026-12-26/australia-ashes-captain",
     "published_date": "2026-12-26"
    }
   }
@@ -131,36 +131,32 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "7A",
+     "word": "8A",
      "guess": "ASHES"
     },
     {
-     "word": "2D",
+     "word": "4A",
      "guess": "REAL"
     },
     {
-     "word": "1A",
-     "guess": "BRAZIL"
-    },
-    {
-     "word": "4D",
-     "guess": "GENEVA"
+     "word": "7A",
+     "guess": "LEAGUE"
     },
     {
      "word": "3D",
-     "guess": "DUBLIN"
+     "guess": "GENEVA"
     },
     {
-     "word": "5A",
-     "guess": ""
+     "word": "1A",
+     "guess": "ADELAIDE"
     },
     {
-     "word": "8A",
-     "guess": ""
+     "word": "6A",
+     "guess": "HAMILTON"
     },
     {
-     "word": "6D",
-     "guess": ""
+     "word": "2D",
+     "guess": "GENEVA"
     }
    ],
    "gave_up": true,
@@ -170,79 +166,79 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "5A",
-     "guess": "ICELAND"
+     "word": "6A",
+     "guess": "WEST"
     },
     {
      "word": "3D",
-     "guess": "AIRBUS"
-    },
-    {
-     "word": "4D",
      "guess": "GENEVA"
     },
     {
-     "word": "7A",
+     "word": "8A",
      "guess": "ASHES"
     },
     {
-     "word": "2D",
+     "word": "7A",
+     "guess": "LEAGUE"
+    },
+    {
+     "word": "5D",
+     "guess": "LONDON"
+    },
+    {
+     "word": "4A",
      "guess": "REAL"
     },
     {
      "word": "1A",
-     "guess": "BRAZIL"
+     "guess": ""
     },
     {
-     "word": "8A",
-     "guess": "SUNDANCE"
-    },
-    {
-     "word": "6D",
-     "guess": "JOSH"
+     "word": "2D",
+     "guess": "DUBLIN"
     }
    ],
    "gave_up": false,
-   "words_solved": 7
+   "words_solved": 6
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "6D",
-     "guess": "CERN"
-    },
-    {
-     "word": "7A",
-     "guess": "ASHES"
-    },
-    {
-     "word": "4D",
+     "word": "3D",
      "guess": "GENEVA"
     },
     {
-     "word": "3D",
-     "guess": "AIRBUS"
+     "word": "8A",
+     "guess": "ASHES"
     },
     {
-     "word": "1A",
-     "guess": "MADRID"
+     "word": "7A",
+     "guess": "LEAGUE"
     },
     {
      "word": "2D",
-     "guess": ""
+     "guess": "EUROPE"
     },
     {
-     "word": "5A",
-     "guess": ""
+     "word": "1A",
+     "guess": "CANBERRA"
     },
     {
-     "word": "8A",
-     "guess": ""
+     "word": "4A",
+     "guess": "REAL"
+    },
+    {
+     "word": "6A",
+     "guess": "ICELAND"
+    },
+    {
+     "word": "5D",
+     "guess": "NORWAY"
     }
    ],
    "gave_up": false,
-   "words_solved": 4
+   "words_solved": 6
   }
  ]
 }

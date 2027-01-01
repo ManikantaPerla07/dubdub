@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "final-3",
+ "news_date": "2027-01-01",
+ "grid": [
+  "#####B###",
+  "##CANADA#",
+  "#####M###",
+  "###LOBOS#",
+  "C#C##A#I#",
+  "H#H####X#",
+  "I#A#POKER",
+  "N#S####R#",
+  "AMERICAS#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "BAMBA",
+   "clue": "Louie P\u00e9rez, co-founder of La ______ hitmakers Los Lobos, dies at 73",
+   "topic": "entertainment",
+   "source": {
+    "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+    "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "CANADA",
+   "clue": "Trump raises US auto tariffs on ______ in trade war escalation",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "LOBOS",
+   "clue": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los ______, dies at 73",
+   "topic": "entertainment",
+   "source": {
+    "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+    "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "SIXERS",
+   "clue": "______ beat Renegades by one run - Big Bash scorecard",
+   "topic": "sports",
+   "source": {
+    "title": "Sixers beat Renegades by one run - Big Bash scorecard",
+    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "answer": "CHINA",
+   "clue": "Experts say the levies could disrupt North America's automotive sector - the second-largest",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "answer": "CHASE",
+   "clue": "Burrow & ______ inspire Bengals to win over Ravens",
+   "topic": "sports",
+   "source": {
+    "title": "Burrow & Chase inspire Bengals to win over Ravens",
+    "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "answer": "POKER",
+   "clue": "______ player, pilot and part-time wrestler among new Traitors contestants",
+   "topic": "entertainment",
+   "source": {
+    "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+    "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "AMERICAS",
+   "clue": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published_date": "2027-01-01"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "SIXERS"
+    },
+    {
+     "word": "6D",
+     "guess": "CHASE"
+    },
+    {
+     "word": "2A",
+     "guess": "CANADA"
+    },
+    {
+     "word": "1D",
+     "guess": "BAMBA"
+    },
+    {
+     "word": "3A",
+     "guess": "LOBOS"
+    },
+    {
+     "word": "7A",
+     "guess": "POKER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "NORTH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "BAMBA"
+    },
+    {
+     "word": "3A",
+     "guess": "LOBOS"
+    },
+    {
+     "word": "2A",
+     "guess": "CANADA"
+    },
+    {
+     "word": "7A",
+     "guess": "POKER"
+    },
+    {
+     "word": "4D",
+     "guess": "SIXERS"
+    },
+    {
+     "word": "6D",
+     "guess": "DAVID"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "NORTH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "CANADA"
+    },
+    {
+     "word": "5D",
+     "guess": "CHINA"
+    },
+    {
+     "word": "1D",
+     "guess": "BAMBA"
+    },
+    {
+     "word": "3A",
+     "guess": "LOBOS"
+    },
+    {
+     "word": "4D",
+     "guess": "SIXERS"
+    },
+    {
+     "word": "8A",
+     "guess": "AMERICAS"
+    },
+    {
+     "word": "6D",
+     "guess": "CHASE"
+    },
+    {
+     "word": "7A",
+     "guess": "POKER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

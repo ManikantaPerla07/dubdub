@@ -111,8 +111,9 @@ class PlayerAgent:
             if streak >= cfg["miss_limit"]:
                 gave_up = True
                 break
-        for word_id in remaining:  # unattempted after giving up: empty guesses
-            attempts.append({"word": word_id, "guess": ""})
+        # Attempts end where play ends: like the sample puzzle, a persona who
+        # gives up simply stops (the official checker rejects any further
+        # attempts, even empty ones).
         answer_by_id = {w["id"]: w["answer"] for w in word_features}
         return {
             "persona": persona,

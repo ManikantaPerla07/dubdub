@@ -1,16 +1,16 @@
 {
   "topic_weights": {
-    "sports": 0.2995,
-    "entertainment": 0.2792,
-    "current_affairs": 0.3833,
-    "other": 0.038
+    "sports": 0.2853,
+    "entertainment": 0.352,
+    "current_affairs": 0.318,
+    "other": 0.0447
   },
   "difficulty": {
-    "sports": 0.4570512820512821,
-    "entertainment": 0.535,
-    "current_affairs": 0.4193055555555556,
+    "sports": 0.4949519230769231,
+    "entertainment": 0.44253739316239316,
+    "current_affairs": 0.35745192307692303,
     "other": 0.45
   },
-  "clue_full_share": 0.13999999999999996,
+  "clue_full_share": 0.3,
   "rounds_completed": 5
 }

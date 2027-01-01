@@ -2,22 +2,64 @@
  "puzzle_id": "round-4",
  "news_date": "2026-12-27",
  "grid": [
-  "##TENNIS#",
-  "###N#####",
-  "SINGER###",
-  "W##L##S#B",
-  "E##A##E#A",
-  "D#INTER#I",
-  "E##D##I#L",
-  "N###ADELE",
-  "########Y"
+  "WEMBLEY##",
+  "###A####V",
+  "#TENNIS#O",
+  "#O#K##W#L",
+  "#K####E#T",
+  "#Y##INDIA",
+  "#O####E##",
+  "###FRENCH",
+  "#########"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 3,
+   "col": 1,
+   "answer": "WEMBLEY",
+   "clue": "Singer Adele sells out eleven nights at ______ Stadium",
+   "topic": "entertainment",
+   "source": {
+    "title": "Singer Adele sells out eleven nights at Wembley Stadium",
+    "url": "https://example.com/news/2026-12-27/adele-wembley-nights",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "BANK",
+   "clue": "______ of England holds rates steady as inflation cools in London",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bank of England holds rates steady as inflation cools in London",
+    "url": "https://example.com/news/2026-12-27/bank-england-holds-rates",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "VOLTA",
+   "clue": "Electric car maker ______ opens giant battery plant in Gdansk",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Electric car maker Volta opens giant battery plant in Gdansk",
+    "url": "https://example.com/news/2026-12-27/volta-gdansk-battery",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
    "answer": "TENNIS",
    "clue": "______ star Coco Gauff reaches final at French Open in Paris",
    "topic": "sports",
@@ -28,38 +70,24 @@
    }
   },
   {
-   "id": "2D",
+   "id": "4D",
    "direction": "down",
-   "row": 1,
-   "col": 4,
-   "answer": "ENGLAND",
-   "clue": "Bank of ______ holds rates steady as inflation cools in London",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Bank of England holds rates steady as inflation cools in London",
-    "url": "https://example.com/news/2026-12-27/bank-england-holds-rates",
-    "published_date": "2026-12-27"
-   }
-  },
-  {
-   "id": "3A",
-   "direction": "across",
    "row": 3,
-   "col": 1,
-   "answer": "SINGER",
-   "clue": "______ Adele sells out eleven nights at Wembley Stadium",
+   "col": 2,
+   "answer": "TOKYO",
+   "clue": "Netflix commissioned a drama series set in ______.",
    "topic": "entertainment",
    "source": {
-    "title": "Singer Adele sells out eleven nights at Wembley Stadium",
-    "url": "https://example.com/news/2026-12-27/adele-wembley-nights",
+    "title": "Streaming giant Netflix commissions drama series set in Tokyo",
+    "url": "https://example.com/news/2026-12-27/netflix-tokyo-drama",
     "published_date": "2026-12-27"
    }
   },
   {
-   "id": "3D",
+   "id": "5D",
    "direction": "down",
    "row": 3,
-   "col": 1,
+   "col": 7,
    "answer": "SWEDEN",
    "clue": "The factory in Poland will supply cars built in Germany and ______.",
    "topic": "current_affairs",
@@ -70,44 +98,16 @@
    }
   },
   {
-   "id": "4D",
-   "direction": "down",
-   "row": 4,
-   "col": 7,
-   "answer": "SERIE",
-   "clue": "Inter Milan top ______ A after win over Juventus in Turin",
-   "topic": "sports",
-   "source": {
-    "title": "Inter Milan top Serie A after win over Juventus in Turin",
-    "url": "https://example.com/news/2026-12-27/inter-juventus-turin",
-    "published_date": "2026-12-27"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 4,
-   "col": 9,
-   "answer": "BAILEY",
-   "clue": "Governor Andrew ______ said borrowing costs may fall if prices keep cooling in Britain.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Bank of England holds rates steady as inflation cools in London",
-    "url": "https://example.com/news/2026-12-27/bank-england-holds-rates",
-    "published_date": "2026-12-27"
-   }
-  },
-  {
    "id": "6A",
    "direction": "across",
    "row": 6,
-   "col": 3,
-   "answer": "INTER",
-   "clue": "______ Milan moved top of Serie A by beating Juventus in Turin.",
+   "col": 5,
+   "answer": "INDIA",
+   "clue": "______ women beat Australia women in ODI thriller at Eden Gardens",
    "topic": "sports",
    "source": {
-    "title": "Inter Milan top Serie A after win over Juventus in Turin",
-    "url": "https://example.com/news/2026-12-27/inter-juventus-turin",
+    "title": "India women beat Australia women in ODI thriller at Eden Gardens",
+    "url": "https://example.com/news/2026-12-27/india-women-eden-gardens",
     "published_date": "2026-12-27"
    }
   },
@@ -115,13 +115,13 @@
    "id": "7A",
    "direction": "across",
    "row": 8,
-   "col": 5,
-   "answer": "ADELE",
-   "clue": "Singer ______ sells out eleven nights at Wembley Stadium",
-   "topic": "entertainment",
+   "col": 4,
+   "answer": "FRENCH",
+   "clue": "The American star beat the defending champion from Madrid in straight sets at the ______ Open.",
+   "topic": "sports",
    "source": {
-    "title": "Singer Adele sells out eleven nights at Wembley Stadium",
-    "url": "https://example.com/news/2026-12-27/adele-wembley-nights",
+    "title": "Tennis star Coco Gauff reaches final at French Open in Paris",
+    "url": "https://example.com/news/2026-12-27/gauff-french-open-final",
     "published_date": "2026-12-27"
    }
   }
@@ -131,118 +131,118 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "4D",
-     "guess": "SERIE"
+     "word": "7A",
+     "guess": "FRENCH"
     },
     {
      "word": "6A",
-     "guess": "INTER"
+     "guess": "INDIA"
     },
     {
-     "word": "1A",
+     "word": "4A",
      "guess": "TENNIS"
     },
     {
      "word": "2D",
-     "guess": "ENGLAND"
+     "guess": "BANK"
     },
     {
-     "word": "7A",
-     "guess": "ADELE"
+     "word": "1A",
+     "guess": "WEMBLEY"
     },
     {
-     "word": "3A",
-     "guess": "LONDON"
+     "word": "3D",
+     "guess": "VOLTA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
     },
     {
      "word": "5D",
      "guess": ""
-    },
-    {
-     "word": "3D",
-     "guess": "POLAND"
     }
    ],
-   "gave_up": true,
-   "words_solved": 5
+   "gave_up": false,
+   "words_solved": 6
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "7A",
-     "guess": "ADELE"
-    },
-    {
      "word": "4D",
-     "guess": "SERIE"
-    },
-    {
-     "word": "3A",
-     "guess": "SINGER"
-    },
-    {
-     "word": "2D",
-     "guess": "ENGLAND"
+     "guess": "TOKYO"
     },
     {
      "word": "1A",
+     "guess": "WEMBLEY"
+    },
+    {
+     "word": "2D",
+     "guess": "BANK"
+    },
+    {
+     "word": "4A",
      "guess": "TENNIS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
     },
     {
      "word": "6A",
      "guess": "ITALY"
     },
     {
-     "word": "3D",
+     "word": "7A",
      "guess": ""
     },
     {
      "word": "5D",
-     "guess": "SWEDEN"
+     "guess": "POLAND"
     }
    ],
-   "gave_up": false,
-   "words_solved": 5
+   "gave_up": true,
+   "words_solved": 4
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
      "word": "2D",
-     "guess": "ENGLAND"
-    },
-    {
-     "word": "1A",
-     "guess": "GARROS"
-    },
-    {
-     "word": "3A",
-     "guess": "SINGER"
+     "guess": "BANK"
     },
     {
      "word": "3D",
-     "guess": "SWEDEN"
+     "guess": "VOLTA"
+    },
+    {
+     "word": "1A",
+     "guess": "WEMBLEY"
+    },
+    {
+     "word": "6A",
+     "guess": "INDIA"
     },
     {
      "word": "5D",
      "guess": "SWEDEN"
     },
     {
-     "word": "4D",
-     "guess": "PARIS"
+     "word": "4A",
+     "guess": "TENNIS"
     },
     {
-     "word": "7A",
+     "word": "4D",
      "guess": "OSAKA"
     },
     {
-     "word": "6A",
-     "guess": ""
+     "word": "7A",
+     "guess": "MADRID"
     }
    ],
    "gave_up": false,
-   "words_solved": 3
+   "words_solved": 6
   }
  ]
 }

@@ -205,8 +205,9 @@ class CreatorAgent:
             solved[persona] = set()
             attempted[persona] = set()
             for att in play["attempts"]:
-                if att["guess"] != "":
-                    attempted[persona].add(att["word"])
+                # attempts lists exactly the words the persona tried
+                # (an empty guess is a tried-and-missed word)
+                attempted[persona].add(att["word"])
                 # a non-empty guess is either the answer or a wrong word;
                 # words_solved already told us the count, and equality with
                 # the creator's own answer is how the creator scores attempts
