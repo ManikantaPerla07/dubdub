@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-1",
+ "news_date": "2026-12-24",
+ "grid": [
+  "S###V####",
+  "T##SAKA##",
+  "A#L#L##K#",
+  "RHODES#O#",
+  "T#N####H#",
+  "U#DANIEL#",
+  "P#O####I#",
+  "##NAIR###",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "STARTUP",
+   "clue": "______ OrbitAI raises funds to build safer chatbots",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Startup OrbitAI raises funds to build safer chatbots",
+    "url": "https://example.com/news/2026-12-24/orbitai-funding",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "VALE",
+   "clue": "Singer Aria ______ released the album Midnight Rivers to instant success.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Aria Vale album tops charts in twelve countries",
+    "url": "https://example.com/news/2026-12-24/aria-vale-album",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "answer": "SAKA",
+   "clue": "Bukayo ______ created both goals in a frantic finish in London.",
+   "topic": "sports",
+   "source": {
+    "title": "Arsenal beat Chelsea in late London derby thriller",
+    "url": "https://example.com/news/2026-12-24/arsenal-chelsea-derby",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "LONDON",
+   "clue": "Arsenal beat Chelsea in late ______ derby thriller",
+   "topic": "sports",
+   "source": {
+    "title": "Arsenal beat Chelsea in late London derby thriller",
+    "url": "https://example.com/news/2026-12-24/arsenal-chelsea-derby",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "answer": "KOHLI",
+   "clue": "Virat ______ scored an unbeaten century as India beat Australia in Mumbai.",
+   "topic": "sports",
+   "source": {
+    "title": "Kohli century guides India to series win over Australia",
+    "url": "https://example.com/news/2026-12-24/kohli-century-india",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "RHODES",
+   "clue": "Daniel ______ wins best actor award at Cannes",
+   "topic": "entertainment",
+   "source": {
+    "title": "Daniel Rhodes wins best actor award at Cannes",
+    "url": "https://example.com/news/2026-12-24/rhodes-cannes-award",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "answer": "DANIEL",
+   "clue": "______ Rhodes wins best actor award at Cannes",
+   "topic": "entertainment",
+   "source": {
+    "title": "Daniel Rhodes wins best actor award at Cannes",
+    "url": "https://example.com/news/2026-12-24/rhodes-cannes-award",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "answer": "NAIR",
+   "clue": "Founder Priya ______ said the new system will be tested in hospitals in Toronto.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Startup OrbitAI raises funds to build safer chatbots",
+    "url": "https://example.com/news/2026-12-24/orbitai-funding",
+    "published_date": "2026-12-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "KOHLI"
+    },
+    {
+     "word": "4D",
+     "guess": "LONDON"
+    },
+    {
+     "word": "7A",
+     "guess": "DANIEL"
+    },
+    {
+     "word": "6A",
+     "guess": "RHODES"
+    },
+    {
+     "word": "3A",
+     "guess": "SAKA"
+    },
+    {
+     "word": "2D",
+     "guess": "ARIA"
+    },
+    {
+     "word": "1D",
+     "guess": "ORBITAI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "VALE"
+    },
+    {
+     "word": "6A",
+     "guess": "RHODES"
+    },
+    {
+     "word": "4D",
+     "guess": "LONDON"
+    },
+    {
+     "word": "7A",
+     "guess": "DANIEL"
+    },
+    {
+     "word": "1D",
+     "guess": "STARTUP"
+    },
+    {
+     "word": "5D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "3A",
+     "guess": "FURY"
+    },
+    {
+     "word": "8A",
+     "guess": "BILL"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "NAIR"
+    },
+    {
+     "word": "4D",
+     "guess": "LONDON"
+    },
+    {
+     "word": "6A",
+     "guess": "RHODES"
+    },
+    {
+     "word": "1D",
+     "guess": "STARTUP"
+    },
+    {
+     "word": "7A",
+     "guess": "DANIEL"
+    },
+    {
+     "word": "2D",
+     "guess": "NOVA"
+    },
+    {
+     "word": "5D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "3A",
+     "guess": "FURY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "title": "Cricket Australia name young captain for Ashes series in Sydney",
+  "url": "https://example.com/news/2026-12-26/australia-ashes-captain",
+  "published_date": "2026-12-26",
+  "topic": "sports",
+  "body": "Cricket Australia named a young captain for the Ashes series in Sydney. The selectors backed the opener from Perth to lead the side.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Real Madrid sign teenage striker from Brazil for record fee",
+  "url": "https://example.com/news/2026-12-26/madrid-brazil-striker",
+  "published_date": "2026-12-26",
+  "topic": "sports",
+  "body": "Real Madrid signed a teenage striker from Brazil for a record fee. The forward from Sao Paulo will join the club in Madrid next summer.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Olympic sprinter breaks national record at Diamond League in Zurich",
+  "url": "https://example.com/news/2026-12-26/sprinter-zurich-record",
+  "published_date": "2026-12-26",
+  "topic": "sports",
+  "body": "An Olympic sprinter broke the national record at the Diamond League meeting in Zurich. The athlete from Kenya ran the final straight in Switzerland.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Indie film shot in Iceland wins top prize at Sundance",
+  "url": "https://example.com/news/2026-12-26/iceland-sundance-film",
+  "published_date": "2026-12-26",
+  "topic": "entertainment",
+  "body": "An indie film shot in Iceland won the top prize at Sundance. Director Freya Lindqvist filmed the whole story near a fjord in Norway.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "K-pop group BTS break streaming record with new single",
+  "url": "https://example.com/news/2026-12-26/bts-streaming-record",
+  "published_date": "2026-12-26",
+  "topic": "entertainment",
+  "body": "K-pop group BTS broke a streaming record with their new single. Fans in Seoul streamed the song more than fifty million times.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "West End musical Hamilton extends run to next spring",
+  "url": "https://example.com/news/2026-12-26/hamilton-west-end",
+  "published_date": "2026-12-26",
+  "topic": "entertainment",
+  "body": "The West End production of Hamilton extended its run until next spring. Producers in London said demand for tickets remains exceptionally strong.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Budget surplus narrows as defence spending rises in Canberra",
+  "url": "https://example.com/news/2026-12-26/canberra-budget-surplus",
+  "published_date": "2026-12-26",
+  "topic": "current_affairs",
+  "body": "The budget surplus narrowed as defence spending rose in Canberra. Treasurer Josh Callaghan blamed higher costs for ships built in Adelaide.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Airline Meridian orders fifty planes in deal with Airbus in Toulouse",
+  "url": "https://example.com/news/2026-12-26/meridian-airbus-order",
+  "published_date": "2026-12-26",
+  "topic": "current_affairs",
+  "body": "Airline Meridian ordered fifty planes from Airbus in a deal signed in Toulouse. The carrier said the jets will serve routes from Dublin to Lisbon.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Scientists in Geneva report breakthrough in fusion experiment",
+  "url": "https://example.com/news/2026-12-26/geneva-fusion-breakthrough",
+  "published_date": "2026-12-26",
+  "topic": "current_affairs",
+  "body": "Scientists in Geneva reported a breakthrough in a fusion experiment. The team at CERN held the hot plasma longer than any rival laboratory in Europe.",
+  "source": "bundled-demo-corpus"
+ }
+]

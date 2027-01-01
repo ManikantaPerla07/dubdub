@@ -1,0 +1,74 @@
+[
+ {
+  "title": "Kohli century guides India to series win over Australia",
+  "url": "https://example.com/news/2026-12-24/kohli-century-india",
+  "published_date": "2026-12-24",
+  "topic": "sports",
+  "body": "Virat Kohli scored an unbeaten century as India beat Australia in Mumbai. The chase reached its target with eleven balls to spare at the Wankhede Stadium.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Arsenal beat Chelsea in late London derby thriller",
+  "url": "https://example.com/news/2026-12-24/arsenal-chelsea-derby",
+  "published_date": "2026-12-24",
+  "topic": "sports",
+  "body": "Arsenal scored twice in the final ten minutes to defeat Chelsea at the Emirates. Bukayo Saka created both goals in a frantic finish in London.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Fury retains heavyweight belt after twelve-round Paris fight",
+  "url": "https://example.com/news/2026-12-24/fury-paris-belt",
+  "published_date": "2026-12-24",
+  "topic": "sports",
+  "body": "The heavyweight champion retained his belt after a twelve-round fight in Paris. Tyson Fury won on points against the challenger from Manchester.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Space drama trailer breaks one-day viewing record",
+  "url": "https://example.com/news/2026-12-24/space-drama-trailer",
+  "published_date": "2026-12-24",
+  "topic": "entertainment",
+  "body": "The trailer for the space drama Mission Horizon broke a one-day viewing record. Studio Nova said the preview was watched forty million times in a day.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Aria Vale album tops charts in twelve countries",
+  "url": "https://example.com/news/2026-12-24/aria-vale-album",
+  "published_date": "2026-12-24",
+  "topic": "entertainment",
+  "body": "Singer Aria Vale released the album Midnight Rivers to instant success. The record reached number one in twelve countries including Canada.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Daniel Rhodes wins best actor award at Cannes",
+  "url": "https://example.com/news/2026-12-24/rhodes-cannes-award",
+  "published_date": "2026-12-24",
+  "topic": "entertainment",
+  "body": "Daniel Rhodes won best actor at Cannes for his role in The Last Lighthouse. The jury praised his quiet performance as a lighthouse keeper from Norway.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Parliament passes landmark digital privacy bill",
+  "url": "https://example.com/news/2026-12-24/parliament-privacy-bill",
+  "published_date": "2026-12-24",
+  "topic": "current_affairs",
+  "body": "Parliament approved the Digital Privacy Bill after a long debate in Westminster. Ministers said the law gives citizens stronger control over personal data.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Central bank cuts interest rates for third time this year",
+  "url": "https://example.com/news/2026-12-24/central-bank-rate-cut",
+  "published_date": "2026-12-24",
+  "topic": "current_affairs",
+  "body": "The central bank cut interest rates by a quarter point in Frankfurt. Governor Elena Marsh said inflation is finally cooling across Europe.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Startup OrbitAI raises funds to build safer chatbots",
+  "url": "https://example.com/news/2026-12-24/orbitai-funding",
+  "published_date": "2026-12-24",
+  "topic": "current_affairs",
+  "body": "Startup OrbitAI raised eighty million dollars to build safer chatbots. Founder Priya Nair said the new system will be tested in hospitals in Toronto.",
+  "source": "bundled-demo-corpus"
+ }
+]

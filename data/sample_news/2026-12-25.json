@@ -1,0 +1,74 @@
+[
+ {
+  "title": "India clinch T20 series with win over England in Chennai",
+  "url": "https://example.com/news/2026-12-25/india-t20-england",
+  "published_date": "2026-12-25",
+  "topic": "sports",
+  "body": "India sealed the series by beating England in Chennai on Tuesday. Captain Rohit Sharma praised the bowlers from Chennai after the win.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Liverpool edge Manchester City in five-goal Anfield classic",
+  "url": "https://example.com/news/2026-12-25/liverpool-city-anfield",
+  "published_date": "2026-12-25",
+  "topic": "sports",
+  "body": "Liverpool beat Manchester City in a five-goal thriller at Anfield. Mohamed Salah scored the winner after a counterattack involving Darwin Nunez.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Gukesh stuns world champion in chess thriller in Oslo",
+  "url": "https://example.com/news/2026-12-25/gukesh-oslo-chess",
+  "published_date": "2026-12-25",
+  "topic": "sports",
+  "body": "Teenager Gukesh Dommaraju defeated the world champion in Oslo. The victory in Norway moved the young Indian star up the global rankings.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Leonardo DiCaprio film premieres to standing ovation in Venice",
+  "url": "https://example.com/news/2026-12-25/dicaprio-venice-premiere",
+  "published_date": "2026-12-25",
+  "topic": "entertainment",
+  "body": "The new film from Leonardo DiCaprio received a long standing ovation in Venice. Critics called it the finest work of the festival in Italy.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Taylor Swift announces surprise album recorded in Nashville",
+  "url": "https://example.com/news/2026-12-25/swift-nashville-album",
+  "published_date": "2026-12-25",
+  "topic": "entertainment",
+  "body": "Taylor Swift announced a surprise album recorded in Nashville. The singer said the songs were written during quiet weeks in Tennessee.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Bafta honour for veteran actor Helen Mirren in London",
+  "url": "https://example.com/news/2026-12-25/mirren-bafta-honour",
+  "published_date": "2026-12-25",
+  "topic": "entertainment",
+  "body": "Helen Mirren received a Bafta honour at a ceremony in London. The veteran actor thanked directors from stage in the capital.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Senate approves sweeping housing plan for young families",
+  "url": "https://example.com/news/2026-12-25/senate-housing-plan",
+  "published_date": "2026-12-25",
+  "topic": "current_affairs",
+  "body": "The Senate approved a housing plan aimed at young families in the suburbs. Senator Claire Dubois said rents in cities like Lyon remain too high.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Tech giant Nimbus unveils chip faster than rivals in California",
+  "url": "https://example.com/news/2026-12-25/nimbus-chip-unveil",
+  "published_date": "2026-12-25",
+  "topic": "current_affairs",
+  "body": "Nimbus unveiled a chip that it says outperforms rivals in California. Chief executive Martin Cole demonstrated the processor in San Jose.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Oil prices fall as Opec signals higher output from Riyadh",
+  "url": "https://example.com/news/2026-12-25/opec-oil-prices",
+  "published_date": "2026-12-25",
+  "topic": "current_affairs",
+  "body": "Oil prices fell after ministers from Opec signalled higher output from Riyadh. Analysts in Vienna expect supply to rise through the spring.",
+  "source": "bundled-demo-corpus"
+ }
+]

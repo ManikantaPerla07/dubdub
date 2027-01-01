@@ -1,0 +1,74 @@
+[
+ {
+  "title": "Australia win Boxing Day test at Melbourne Cricket Ground",
+  "url": "https://example.com/news/2026-12-31/australia-boxing-day-test",
+  "published_date": "2026-12-31",
+  "topic": "sports",
+  "body": "Australia won the Boxing Day test at the Melbourne Cricket Ground. Pat Cummins led the attack on the final day in Victoria before crowds from Sydney.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Football club Newcastle sign striker from Sweden in record deal",
+  "url": "https://example.com/news/2026-12-31/newcastle-swedish-striker",
+  "published_date": "2026-12-31",
+  "topic": "sports",
+  "body": "Newcastle signed a striker from Sweden in a record deal. The forward from Stockholm will play at St James Park in the north of England.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Athlete Hassan completes double at European championships in Rome",
+  "url": "https://example.com/news/2026-12-31/hassan-rome-double",
+  "published_date": "2026-12-31",
+  "topic": "sports",
+  "body": "Sifan Hassan completed a long-distance double at the championships in Rome. The Dutch athlete won gold ahead of runners from Italy and Spain.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Festival film from Finland charms critics in Cannes again",
+  "url": "https://example.com/news/2026-12-31/finland-cannes-film",
+  "published_date": "2026-12-31",
+  "topic": "entertainment",
+  "body": "A film from Finland charmed critics in Cannes again this year. Director Aki Lindholm shot the comedy in Helsinki and Tampere during winter.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Pop duo from Sweden release album recorded on island of Gotland",
+  "url": "https://example.com/news/2026-12-31/swedish-duo-gotland",
+  "published_date": "2026-12-31",
+  "topic": "entertainment",
+  "body": "A pop duo from Sweden released an album recorded on the island of Gotland. The brothers from Gothenburg wrote the songs during a summer in Visby.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Streamer announces live concert from rooftop in New York",
+  "url": "https://example.com/news/2026-12-31/rooftop-new-york-concert",
+  "published_date": "2026-12-31",
+  "topic": "entertainment",
+  "body": "A streamer announced a live concert from a rooftop in New York. The artist from Brooklyn will perform in Manhattan for fans across America.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Summit in Reykjavik agrees Arctic shipping rules with Norway",
+  "url": "https://example.com/news/2026-12-31/reykjavik-arctic-rules",
+  "published_date": "2026-12-31",
+  "topic": "current_affairs",
+  "body": "Leaders meeting in Reykjavik agreed Arctic shipping rules with Norway. Iceland hosted diplomats from Oslo and Ottawa in the far north.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Retail giant Tesco creates thousands of jobs in Leeds warehouses",
+  "url": "https://example.com/news/2026-12-31/tesco-leeds-jobs",
+  "published_date": "2026-12-31",
+  "topic": "current_affairs",
+  "body": "Tesco created thousands of jobs in warehouses near Leeds. The retailer said distribution centres in Yorkshire will hire staff from Bradford.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Research vessel reaches North Pole in expedition from Tromso",
+  "url": "https://example.com/news/2026-12-31/tromso-north-pole-vessel",
+  "published_date": "2026-12-31",
+  "topic": "current_affairs",
+  "body": "A research vessel reached the North Pole on an expedition from Tromso. Scientists from Norway measured ice near Svalbard during the voyage.",
+  "source": "bundled-demo-corpus"
+ }
+]

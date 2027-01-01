@@ -1,0 +1,74 @@
+[
+ {
+  "title": "Pakistan pace attack too strong for New Zealand in Lahore test",
+  "url": "https://example.com/news/2026-12-28/pakistan-lahore-test",
+  "published_date": "2026-12-28",
+  "topic": "sports",
+  "body": "Pakistan bowled out New Zealand cheaply in Lahore to win the test. Shaheen Afridi led the pace attack for the home side in Punjab.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Formula One champion Verstappen wins season opener in Bahrain",
+  "url": "https://example.com/news/2026-12-28/verstappen-bahrain-opener",
+  "published_date": "2026-12-28",
+  "topic": "sports",
+  "body": "Max Verstappen won the season opener in Bahrain for Red Bull. The champion finished ahead of Norris after a calm drive in Sakhir.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Boxing promoter announces title fight in Las Vegas next autumn",
+  "url": "https://example.com/news/2026-12-28/boxing-las-vegas-fight",
+  "published_date": "2026-12-28",
+  "topic": "sports",
+  "body": "A boxing promoter announced a title fight in Las Vegas next autumn. The bout at the MGM Grand will feature champions from Mexico and Japan.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Film festival in Berlin honours director from Romania",
+  "url": "https://example.com/news/2026-12-28/berlin-festival-romania",
+  "published_date": "2026-12-28",
+  "topic": "entertainment",
+  "body": "The festival in Berlin honoured a director from Romania. Ada Popescu received the prize for a film about fishermen in the Danube delta.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Pop star Dua Lipa releases surprise single recorded in Pristina",
+  "url": "https://example.com/news/2026-12-28/dua-pristina-single",
+  "published_date": "2026-12-28",
+  "topic": "entertainment",
+  "body": "Dua Lipa released a surprise single she recorded in Pristina. The singer wrote the chorus with producers from Kosovo in a studio in the capital.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Museum exhibition on Picasso breaks visitor record in Madrid",
+  "url": "https://example.com/news/2026-12-28/picasso-madrid-exhibition",
+  "published_date": "2026-12-28",
+  "topic": "entertainment",
+  "body": "An exhibition on Picasso broke the visitor record at a museum in Madrid. The Prado in Spain welcomed crowds from Barcelona and Valencia.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Trade deal between Canada and Britain signed in Ottawa",
+  "url": "https://example.com/news/2026-12-28/canada-britain-trade",
+  "published_date": "2026-12-28",
+  "topic": "current_affairs",
+  "body": "Canada and Britain signed a trade deal in Ottawa. The agreement lets farmers in Ontario export wheat to mills in Yorkshire.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Pharma giant Novartis trials Alzheimer drug in Basel hospitals",
+  "url": "https://example.com/news/2026-12-28/novartis-alzheimer-trial",
+  "published_date": "2026-12-28",
+  "topic": "current_affairs",
+  "body": "Novartis began trials of an Alzheimer drug in hospitals in Basel. Doctors in Switzerland said early results from Zurich look encouraging.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "City of Copenhagen bans cars from historic centre next year",
+  "url": "https://example.com/news/2026-12-28/copenhagen-car-ban",
+  "published_date": "2026-12-28",
+  "topic": "current_affairs",
+  "body": "Copenhagen will ban cars from its historic centre next year. The mayor of the Danish capital said buses from Sweden will still serve the old town.",
+  "source": "bundled-demo-corpus"
+ }
+]

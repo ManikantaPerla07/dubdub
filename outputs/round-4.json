@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-4",
+ "news_date": "2026-12-27",
+ "grid": [
+  "##TENNIS#",
+  "###N#####",
+  "SINGER###",
+  "W##L##S#B",
+  "E##A##E#A",
+  "D#INTER#I",
+  "E##D##I#L",
+  "N###ADELE",
+  "########Y"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "TENNIS",
+   "clue": "______ star Coco Gauff reaches final at French Open in Paris",
+   "topic": "sports",
+   "source": {
+    "title": "Tennis star Coco Gauff reaches final at French Open in Paris",
+    "url": "https://example.com/news/2026-12-27/gauff-french-open-final",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "ENGLAND",
+   "clue": "Bank of ______ holds rates steady as inflation cools in London",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bank of England holds rates steady as inflation cools in London",
+    "url": "https://example.com/news/2026-12-27/bank-england-holds-rates",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "SINGER",
+   "clue": "______ Adele sells out eleven nights at Wembley Stadium",
+   "topic": "entertainment",
+   "source": {
+    "title": "Singer Adele sells out eleven nights at Wembley Stadium",
+    "url": "https://example.com/news/2026-12-27/adele-wembley-nights",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "answer": "SWEDEN",
+   "clue": "The factory in Poland will supply cars built in Germany and ______.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Electric car maker Volta opens giant battery plant in Gdansk",
+    "url": "https://example.com/news/2026-12-27/volta-gdansk-battery",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "SERIE",
+   "clue": "Inter Milan top ______ A after win over Juventus in Turin",
+   "topic": "sports",
+   "source": {
+    "title": "Inter Milan top Serie A after win over Juventus in Turin",
+    "url": "https://example.com/news/2026-12-27/inter-juventus-turin",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "BAILEY",
+   "clue": "Governor Andrew ______ said borrowing costs may fall if prices keep cooling in Britain.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bank of England holds rates steady as inflation cools in London",
+    "url": "https://example.com/news/2026-12-27/bank-england-holds-rates",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "answer": "INTER",
+   "clue": "______ Milan moved top of Serie A by beating Juventus in Turin.",
+   "topic": "sports",
+   "source": {
+    "title": "Inter Milan top Serie A after win over Juventus in Turin",
+    "url": "https://example.com/news/2026-12-27/inter-juventus-turin",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 5,
+   "answer": "ADELE",
+   "clue": "Singer ______ sells out eleven nights at Wembley Stadium",
+   "topic": "entertainment",
+   "source": {
+    "title": "Singer Adele sells out eleven nights at Wembley Stadium",
+    "url": "https://example.com/news/2026-12-27/adele-wembley-nights",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "SERIE"
+    },
+    {
+     "word": "6A",
+     "guess": "INTER"
+    },
+    {
+     "word": "1A",
+     "guess": "TENNIS"
+    },
+    {
+     "word": "2D",
+     "guess": "ENGLAND"
+    },
+    {
+     "word": "7A",
+     "guess": "ADELE"
+    },
+    {
+     "word": "3A",
+     "guess": "LONDON"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "POLAND"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ADELE"
+    },
+    {
+     "word": "4D",
+     "guess": "SERIE"
+    },
+    {
+     "word": "3A",
+     "guess": "SINGER"
+    },
+    {
+     "word": "2D",
+     "guess": "ENGLAND"
+    },
+    {
+     "word": "1A",
+     "guess": "TENNIS"
+    },
+    {
+     "word": "6A",
+     "guess": "ITALY"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "SWEDEN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ENGLAND"
+    },
+    {
+     "word": "1A",
+     "guess": "GARROS"
+    },
+    {
+     "word": "3A",
+     "guess": "SINGER"
+    },
+    {
+     "word": "3D",
+     "guess": "SWEDEN"
+    },
+    {
+     "word": "5D",
+     "guess": "SWEDEN"
+    },
+    {
+     "word": "4D",
+     "guess": "PARIS"
+    },
+    {
+     "word": "7A",
+     "guess": "OSAKA"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "final-1",
+ "news_date": "2026-12-29",
+ "grid": [
+  "#########",
+  "##CELTIC#",
+  "######N##",
+  "######D##",
+  "#O#D##IPL",
+  "#SHARMA#E",
+  "#C#V####E",
+  "LAGOS###D",
+  "#R#S####S"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "CELTIC",
+   "clue": "______ beat Rangers in Glasgow derby to stay top of league",
+   "topic": "sports",
+   "source": {
+    "title": "Celtic beat Rangers in Glasgow derby to stay top of league",
+    "url": "https://example.com/news/2026-12-29/celtic-rangers-derby",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "answer": "INDIA",
+   "clue": "Solar farm in Rajasthan to power a million homes in ______",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Solar farm in Rajasthan to power a million homes in India",
+    "url": "https://example.com/news/2026-12-29/rajasthan-solar-farm",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 5,
+   "col": 2,
+   "answer": "OSCAR",
+   "clue": "______ buzz grows for film shot entirely in Morocco desert",
+   "topic": "entertainment",
+   "source": {
+    "title": "Oscar buzz grows for film shot entirely in Morocco desert",
+    "url": "https://example.com/news/2026-12-29/morocco-oscar-film",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "answer": "DAVOS",
+   "clue": "Finance ministers met in ______ to discuss sovereign debt.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Finance ministers meet in Davos to tackle sovereign debt",
+    "url": "https://example.com/news/2026-12-29/davos-debt-meeting",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 7,
+   "answer": "IPL",
+   "clue": "Sharma ton powers Mumbai Indians to ______ final in Chennai",
+   "topic": "sports",
+   "source": {
+    "title": "Sharma ton powers Mumbai Indians to IPL final in Chennai",
+    "url": "https://example.com/news/2026-12-29/sharma-ipl-final",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "LEEDS",
+   "clue": "The firm in England said hospitals in ______ will test the technology.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Chip designer in Cambridge unveils tiny processor for medical devices",
+    "url": "https://example.com/news/2026-12-29/cambridge-chip-device",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "SHARMA",
+   "clue": "______ ton powers Mumbai Indians to IPL final in Chennai",
+   "topic": "sports",
+   "source": {
+    "title": "Sharma ton powers Mumbai Indians to IPL final in Chennai",
+    "url": "https://example.com/news/2026-12-29/sharma-ipl-final",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "answer": "LAGOS",
+   "clue": "A novel by a Nigerian author won a global fiction prize in ______.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Novel by Nigerian author wins global fiction prize in Lagos",
+    "url": "https://example.com/news/2026-12-29/okafor-lagos-novel",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "IPL"
+    },
+    {
+     "word": "2D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "7A",
+     "guess": "SHARMA"
+    },
+    {
+     "word": "1A",
+     "guess": "CELTIC"
+    },
+    {
+     "word": "3D",
+     "guess": "OSCAR"
+    },
+    {
+     "word": "4D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "8A",
+     "guess": "SEOUL"
+    },
+    {
+     "word": "6D",
+     "guess": "INDIA"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "LAGOS"
+    },
+    {
+     "word": "3D",
+     "guess": "OSCAR"
+    },
+    {
+     "word": "5A",
+     "guess": "IPL"
+    },
+    {
+     "word": "2D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "7A",
+     "guess": "SHARMA"
+    },
+    {
+     "word": "1A",
+     "guess": "CELTIC"
+    },
+    {
+     "word": "4D",
+     "guess": "SWISS"
+    },
+    {
+     "word": "6D",
+     "guess": "DAVOS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "DAVOS"
+    },
+    {
+     "word": "2D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "5A",
+     "guess": "IPL"
+    },
+    {
+     "word": "7A",
+     "guess": "SHARMA"
+    },
+    {
+     "word": "6D",
+     "guess": "LEEDS"
+    },
+    {
+     "word": "3D",
+     "guess": "OSCAR"
+    },
+    {
+     "word": "1A",
+     "guess": "CELTIC"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "title": "Sharma ton powers Mumbai Indians to IPL final in Chennai",
+  "url": "https://example.com/news/2026-12-29/sharma-ipl-final",
+  "published_date": "2026-12-29",
+  "topic": "sports",
+  "body": "Rohit Sharma scored a century as Mumbai Indians reached the IPL final in Chennai. The captain thanked fans in Mumbai after the chase in Tamil Nadu.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Celtic beat Rangers in Glasgow derby to stay top of league",
+  "url": "https://example.com/news/2026-12-29/celtic-rangers-derby",
+  "published_date": "2026-12-29",
+  "topic": "sports",
+  "body": "Celtic defeated Rangers in the Glasgow derby to stay top of the league. A goal from the Japanese midfielder settled the match in Scotland.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Marathon runner Kiprop shatters course record in Boston",
+  "url": "https://example.com/news/2026-12-29/kiprop-boston-marathon",
+  "published_date": "2026-12-29",
+  "topic": "sports",
+  "body": "Felix Kiprop shattered the course record at the Boston marathon. The Kenyan runner finished ahead of athletes from Ethiopia and Uganda in Massachusetts.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Oscar buzz grows for film shot entirely in Morocco desert",
+  "url": "https://example.com/news/2026-12-29/morocco-oscar-film",
+  "published_date": "2026-12-29",
+  "topic": "entertainment",
+  "body": "Oscar buzz is growing for a film shot entirely in the desert of Morocco. Director Youssef Amrani filmed the epic near Merzouga with actors from Casablanca.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Rock band Coldplay announce stadium tour across Europe and Asia",
+  "url": "https://example.com/news/2026-12-29/coldplay-stadium-tour",
+  "published_date": "2026-12-29",
+  "topic": "entertainment",
+  "body": "Coldplay announced a stadium tour across Europe and Asia. Chris Martin said the band will play in Berlin, Paris, Tokyo and Seoul.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Novel by Nigerian author wins global fiction prize in Lagos",
+  "url": "https://example.com/news/2026-12-29/okafor-lagos-novel",
+  "published_date": "2026-12-29",
+  "topic": "entertainment",
+  "body": "A novel by a Nigerian author won a global fiction prize in Lagos. Adaeze Okafor wrote the story about traders in Kano and students in Enugu.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Finance ministers meet in Davos to tackle sovereign debt",
+  "url": "https://example.com/news/2026-12-29/davos-debt-meeting",
+  "published_date": "2026-12-29",
+  "topic": "current_affairs",
+  "body": "Finance ministers met in Davos to discuss sovereign debt. The Swiss resort hosted bankers from Zurich and officials from Argentina.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Solar farm in Rajasthan to power a million homes in India",
+  "url": "https://example.com/news/2026-12-29/rajasthan-solar-farm",
+  "published_date": "2026-12-29",
+  "topic": "current_affairs",
+  "body": "A solar farm in Rajasthan will power a million homes in India. Engineers near Jodhpur said the park is among the largest in Asia.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Chip designer in Cambridge unveils tiny processor for medical devices",
+  "url": "https://example.com/news/2026-12-29/cambridge-chip-device",
+  "published_date": "2026-12-29",
+  "topic": "current_affairs",
+  "body": "A chip designer in Cambridge unveiled a tiny processor for medical devices. The firm in England said hospitals in Leeds will test the technology.",
+  "source": "bundled-demo-corpus"
+ }
+]

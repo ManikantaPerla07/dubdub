@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-2",
+ "news_date": "2026-12-25",
+ "grid": [
+  "###VENICE",
+  "########N",
+  "SAN###T#G",
+  "##INDIA#L",
+  "##M###Y#A",
+  "##B#HELEN",
+  "##U###O#D",
+  "#OSLO#R##",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "VENICE",
+   "clue": "The new film from Leonardo DiCaprio received a long standing ovation in ______.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Leonardo DiCaprio film premieres to standing ovation in Venice",
+    "url": "https://example.com/news/2026-12-25/dicaprio-venice-premiere",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "ENGLAND",
+   "clue": "India sealed the series by beating ______ in Chennai on Tuesday.",
+   "topic": "sports",
+   "source": {
+    "title": "India clinch T20 series with win over England in Chennai",
+    "url": "https://example.com/news/2026-12-25/india-t20-england",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "SAN",
+   "clue": "Chief executive Martin Cole demonstrated the processor in ______ Jose.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Tech giant Nimbus unveils chip faster than rivals in California",
+    "url": "https://example.com/news/2026-12-25/nimbus-chip-unveil",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "NIMBUS",
+   "clue": "Tech giant ______ unveils chip faster than rivals in California",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Tech giant Nimbus unveils chip faster than rivals in California",
+    "url": "https://example.com/news/2026-12-25/nimbus-chip-unveil",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "TAYLOR",
+   "clue": "______ Swift announces surprise album recorded in Nashville",
+   "topic": "entertainment",
+   "source": {
+    "title": "Taylor Swift announces surprise album recorded in Nashville",
+    "url": "https://example.com/news/2026-12-25/swift-nashville-album",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "INDIA",
+   "clue": "______ sealed the series by beating England in Chennai on Tuesday.",
+   "topic": "sports",
+   "source": {
+    "title": "India clinch T20 series with win over England in Chennai",
+    "url": "https://example.com/news/2026-12-25/india-t20-england",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "HELEN",
+   "clue": "Bafta honour for veteran actor ______ Mirren in London",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bafta honour for veteran actor Helen Mirren in London",
+    "url": "https://example.com/news/2026-12-25/mirren-bafta-honour",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "answer": "OSLO",
+   "clue": "Gukesh stuns world champion in chess thriller in ______",
+   "topic": "sports",
+   "source": {
+    "title": "Gukesh stuns world champion in chess thriller in Oslo",
+    "url": "https://example.com/news/2026-12-25/gukesh-oslo-chess",
+    "published_date": "2026-12-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "OSLO"
+    },
+    {
+     "word": "6A",
+     "guess": "INDIA"
+    },
+    {
+     "word": "4D",
+     "guess": "NIMBUS"
+    },
+    {
+     "word": "2D",
+     "guess": "ENGLAND"
+    },
+    {
+     "word": "7A",
+     "guess": "HELEN"
+    },
+    {
+     "word": "5D",
+     "guess": "TAYLOR"
+    },
+    {
+     "word": "1A",
+     "guess": "MIRREN"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "VENICE"
+    },
+    {
+     "word": "7A",
+     "guess": "HELEN"
+    },
+    {
+     "word": "5D",
+     "guess": "TAYLOR"
+    },
+    {
+     "word": "8A",
+     "guess": "OSLO"
+    },
+    {
+     "word": "4D",
+     "guess": "NIMBUS"
+    },
+    {
+     "word": "2D",
+     "guess": "CHENNAI"
+    },
+    {
+     "word": "6A",
+     "guess": "NUNEZ"
+    },
+    {
+     "word": "3A",
+     "guess": "OIL"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "SAN"
+    },
+    {
+     "word": "4D",
+     "guess": "NIMBUS"
+    },
+    {
+     "word": "8A",
+     "guess": "OSLO"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "SALAH"
+    },
+    {
+     "word": "1A",
+     "guess": "MIRREN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  }
+ ]
+}

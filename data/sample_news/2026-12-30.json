@@ -1,0 +1,74 @@
+[
+ {
+  "title": "India seal series in Ranchi as Bumrah takes five wickets",
+  "url": "https://example.com/news/2026-12-30/bumrah-ranchi-five-for",
+  "published_date": "2026-12-30",
+  "topic": "sports",
+  "body": "Jasprit Bumrah took five wickets as India sealed the series in Ranchi. The fast bowler from Ahmedabad led the attack against England in Jharkhand.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Basketball star Wembanyama dazzles crowd in San Antonio",
+  "url": "https://example.com/news/2026-12-30/wembanyama-san-antonio",
+  "published_date": "2026-12-30",
+  "topic": "sports",
+  "body": "Victor Wembanyama dazzled the crowd in San Antonio with a triple-double. The French star plays for the Spurs in Texas of the United States.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Skier Shiffrin wins slalom again at World Cup in Austria",
+  "url": "https://example.com/news/2026-12-30/shiffrin-austria-slalom",
+  "published_date": "2026-12-30",
+  "topic": "sports",
+  "body": "Mikaela Shiffrin won the slalom again at the World Cup in Austria. The American skier dominated the slope in Flachau ahead of rivals from Switzerland.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Trailer for space sequel Voyager breaks opening day record",
+  "url": "https://example.com/news/2026-12-30/voyager-trailer-record",
+  "published_date": "2026-12-30",
+  "topic": "entertainment",
+  "body": "The trailer for the sequel Voyager broke the opening day record. Studio officials in Los Angeles said fans watched it across California and Canada.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Singer Billie Eilish announces arena tour starting in Dublin",
+  "url": "https://example.com/news/2026-12-30/eilish-dublin-tour",
+  "published_date": "2026-12-30",
+  "topic": "entertainment",
+  "body": "Billie Eilish announced an arena tour starting in Dublin. The singer will sing in Ireland before travelling to Manchester and London.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Actor Timothee Chalamet to star in film about Bob Dylan",
+  "url": "https://example.com/news/2026-12-30/chalamet-dylan-film",
+  "published_date": "2026-12-30",
+  "topic": "entertainment",
+  "body": "Timothee Chalamet will star as a young Bob Dylan in a new film. The actor from New York learned guitar in Minnesota for the role.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Parliament in Wellington approves climate law after heated debate",
+  "url": "https://example.com/news/2026-12-30/wellington-climate-law",
+  "published_date": "2026-12-30",
+  "topic": "current_affairs",
+  "body": "Parliament in Wellington approved a climate law after a heated debate. Ministers in New Zealand said farms near Hamilton must cut emissions.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Central bank in Tokyo signals rate rise as yen strengthens",
+  "url": "https://example.com/news/2026-12-30/tokyo-rate-signal",
+  "published_date": "2026-12-30",
+  "topic": "current_affairs",
+  "body": "The central bank in Tokyo signalled a rate rise as the yen strengthened. Officials in Japan said prices in Osaka are rising above target.",
+  "source": "bundled-demo-corpus"
+ },
+ {
+  "title": "Startup in Nairobi builds payment app for farmers in Kenya",
+  "url": "https://example.com/news/2026-12-30/nairobi-farmer-payments",
+  "published_date": "2026-12-30",
+  "topic": "current_affairs",
+  "body": "A startup in Nairobi built a payment app for farmers in Kenya. Founder Wanjiru Kamau said traders in Mombasa already use the service daily.",
+  "source": "bundled-demo-corpus"
+ }
+]

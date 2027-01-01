@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-5",
+ "news_date": "2026-12-28",
+ "grid": [
+  "##FORMULA",
+  "#P#T#####",
+  "#H#T#M#B#",
+  "CANADA#R#",
+  "#R#W#D#I#",
+  "#M#A#R#T#",
+  "LAS#LIPA#",
+  "#####D#I#",
+  "#######N#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "FORMULA",
+   "clue": "______ One champion Verstappen wins season opener in Bahrain",
+   "topic": "sports",
+   "source": {
+    "title": "Formula One champion Verstappen wins season opener in Bahrain",
+    "url": "https://example.com/news/2026-12-28/verstappen-bahrain-opener",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "OTTAWA",
+   "clue": "Trade deal between Canada and Britain signed in ______",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trade deal between Canada and Britain signed in Ottawa",
+    "url": "https://example.com/news/2026-12-28/canada-britain-trade",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "answer": "PHARMA",
+   "clue": "______ giant Novartis trials Alzheimer drug in Basel hospitals",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Pharma giant Novartis trials Alzheimer drug in Basel hospitals",
+    "url": "https://example.com/news/2026-12-28/novartis-alzheimer-trial",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "answer": "MADRID",
+   "clue": "Museum exhibition on Picasso breaks visitor record in ______",
+   "topic": "entertainment",
+   "source": {
+    "title": "Museum exhibition on Picasso breaks visitor record in Madrid",
+    "url": "https://example.com/news/2026-12-28/picasso-madrid-exhibition",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "answer": "BRITAIN",
+   "clue": "Canada and ______ signed a trade deal in Ottawa.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trade deal between Canada and Britain signed in Ottawa",
+    "url": "https://example.com/news/2026-12-28/canada-britain-trade",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "CANADA",
+   "clue": "Trade deal between ______ and Britain signed in Ottawa",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trade deal between Canada and Britain signed in Ottawa",
+    "url": "https://example.com/news/2026-12-28/canada-britain-trade",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "LAS",
+   "clue": "Boxing promoter announces title fight in ______ Vegas next autumn",
+   "topic": "sports",
+   "source": {
+    "title": "Boxing promoter announces title fight in Las Vegas next autumn",
+    "url": "https://example.com/news/2026-12-28/boxing-las-vegas-fight",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "answer": "LIPA",
+   "clue": "Dua ______ released a surprise single she recorded in Pristina.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Pop star Dua Lipa releases surprise single recorded in Pristina",
+    "url": "https://example.com/news/2026-12-28/dua-pristina-single",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "LAS"
+    },
+    {
+     "word": "1A",
+     "guess": "FORMULA"
+    },
+    {
+     "word": "2D",
+     "guess": "OTTAWA"
+    },
+    {
+     "word": "3D",
+     "guess": "PHARMA"
+    },
+    {
+     "word": "6A",
+     "guess": "CANADA"
+    },
+    {
+     "word": "4D",
+     "guess": "MADRID"
+    },
+    {
+     "word": "8A",
+     "guess": "KOSOVO"
+    },
+    {
+     "word": "5D",
+     "guess": "ONTARIO"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "LIPA"
+    },
+    {
+     "word": "4D",
+     "guess": "MADRID"
+    },
+    {
+     "word": "7A",
+     "guess": "LAS"
+    },
+    {
+     "word": "3D",
+     "guess": "ZURICH"
+    },
+    {
+     "word": "6A",
+     "guess": "OTTAWA"
+    },
+    {
+     "word": "2D",
+     "guess": "PHARMA"
+    },
+    {
+     "word": "1A",
+     "guess": "BAHRAIN"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "OTTAWA"
+    },
+    {
+     "word": "6A",
+     "guess": "CANADA"
+    },
+    {
+     "word": "3D",
+     "guess": "PHARMA"
+    },
+    {
+     "word": "7A",
+     "guess": "LAS"
+    },
+    {
+     "word": "5D",
+     "guess": "BRITAIN"
+    },
+    {
+     "word": "4D",
+     "guess": "MADRID"
+    },
+    {
+     "word": "8A",
+     "guess": "LIPA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

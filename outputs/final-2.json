@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "final-2",
+ "news_date": "2026-12-30",
+ "grid": [
+  "#########",
+  "#########",
+  "TOKYO#B#W",
+  "##E###I#A",
+  "SAN#DYLAN",
+  "##Y###L#J",
+  "#RANCHI#I",
+  "####U#E#R",
+  "####P###U"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "TOKYO",
+   "clue": "Central bank in ______ signals rate rise as yen strengthens",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Central bank in Tokyo signals rate rise as yen strengthens",
+    "url": "https://example.com/news/2026-12-30/tokyo-rate-signal",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "KENYA",
+   "clue": "A startup in Nairobi built a payment app for farmers in ______.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Startup in Nairobi builds payment app for farmers in Kenya",
+    "url": "https://example.com/news/2026-12-30/nairobi-farmer-payments",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "BILLIE",
+   "clue": "______ Eilish announced an arena tour starting in Dublin.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Singer Billie Eilish announces arena tour starting in Dublin",
+    "url": "https://example.com/news/2026-12-30/eilish-dublin-tour",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "WANJIRU",
+   "clue": "Founder ______ Kamau said traders in Mombasa already use the service daily.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Startup in Nairobi builds payment app for farmers in Kenya",
+    "url": "https://example.com/news/2026-12-30/nairobi-farmer-payments",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "SAN",
+   "clue": "Basketball star Wembanyama dazzles crowd in ______ Antonio",
+   "topic": "sports",
+   "source": {
+    "title": "Basketball star Wembanyama dazzles crowd in San Antonio",
+    "url": "https://example.com/news/2026-12-30/wembanyama-san-antonio",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "answer": "DYLAN",
+   "clue": "Actor Timothee Chalamet to star in film about Bob ______",
+   "topic": "entertainment",
+   "source": {
+    "title": "Actor Timothee Chalamet to star in film about Bob Dylan",
+    "url": "https://example.com/news/2026-12-30/chalamet-dylan-film",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "answer": "RANCHI",
+   "clue": "Jasprit Bumrah took five wickets as India sealed the series in ______.",
+   "topic": "sports",
+   "source": {
+    "title": "India seal series in Ranchi as Bumrah takes five wickets",
+    "url": "https://example.com/news/2026-12-30/bumrah-ranchi-five-for",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "8D",
+   "direction": "down",
+   "row": 7,
+   "col": 5,
+   "answer": "CUP",
+   "clue": "Skier Shiffrin wins slalom again at World ______ in Austria",
+   "topic": "sports",
+   "source": {
+    "title": "Skier Shiffrin wins slalom again at World Cup in Austria",
+    "url": "https://example.com/news/2026-12-30/shiffrin-austria-slalom",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "SAN"
+    },
+    {
+     "word": "8D",
+     "guess": "CUP"
+    },
+    {
+     "word": "7A",
+     "guess": "RANCHI"
+    },
+    {
+     "word": "1A",
+     "guess": "TOKYO"
+    },
+    {
+     "word": "2D",
+     "guess": "KENYA"
+    },
+    {
+     "word": "6A",
+     "guess": "IRELAND"
+    },
+    {
+     "word": "3D",
+     "guess": "EILISH"
+    },
+    {
+     "word": "4D",
+     "guess": "MOMBASA"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "DYLAN"
+    },
+    {
+     "word": "3D",
+     "guess": "BILLIE"
+    },
+    {
+     "word": "5A",
+     "guess": "SAN"
+    },
+    {
+     "word": "8D",
+     "guess": "CUP"
+    },
+    {
+     "word": "1A",
+     "guess": "KENYA"
+    },
+    {
+     "word": "7A",
+     "guess": "FRENCH"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "MOMBASA"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "KENYA"
+    },
+    {
+     "word": "1A",
+     "guess": "TOKYO"
+    },
+    {
+     "word": "5A",
+     "guess": "SAN"
+    },
+    {
+     "word": "8D",
+     "guess": "CUP"
+    },
+    {
+     "word": "6A",
+     "guess": "DYLAN"
+    },
+    {
+     "word": "4D",
+     "guess": "WANJIRU"
+    },
+    {
+     "word": "7A",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "3D",
+     "guess": "EILISH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}
